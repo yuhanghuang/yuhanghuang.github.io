@@ -1,6 +1,170 @@
 {
-  "updatedAt": "2026-11-25T10:49:26+08:00",
+  "updatedAt": "2026-11-30T09:10:07+08:00",
   "items": [
+    {
+      "id": 608,
+      "title": "FlipVLA: Backdoor Attacks on Vision-Language-Action(VLA) Models Only Through Bit Flips",
+      "url": "https://arxiv.org/abs/2611.33810",
+      "source": "arXiv",
+      "date": "2026-11-25",
+      "summary": "提出无需重训练的 VLA 后门植入方法，仅以有限参数位翻转即可让特定物体触发恶意动作。在 OpenVLA-OFT 与 GR00T N1.7 的四套 LIBERO 任务上攻击成功率达 90.22%–100%，干净场景成功率下降不超过 1.5 个百分点，揭示模型权重篡改可直接转化为物理安全风险。",
+      "tags": [
+        "VLA",
+        "后门攻击",
+        "位翻转",
+        "机器人安全"
+      ]
+    },
+    {
+      "id": 609,
+      "title": "Sparse Poison, Strong Hijack: Efficient Trajectory-Level Backdoors in Vision-Language-Action Models with Only 1% Poisoning",
+      "url": "https://arxiv.org/abs/2611.32304",
+      "source": "arXiv",
+      "date": "2026-11-24",
+      "summary": "仅用 1% 投毒轨迹，结合可微渲染优化 3D 触发物与 source-selective dual-LoRA，即可持续劫持 VLA 的闭环操作轨迹。覆盖 OpenVLA、pi0、pi0.5 等模型并有真机验证和公开代码；这是 exploitlabs 速报带来的漏收线索，已回查 arXiv 原文。",
+      "tags": [
+        "VLA",
+        "数据投毒",
+        "轨迹劫持",
+        "机器人安全"
+      ]
+    },
+    {
+      "id": 610,
+      "title": "Poisoning Self-Evolving Security Policies in LLM Agents",
+      "url": "https://arxiv.org/abs/2611.33385",
+      "source": "arXiv",
+      "date": "2026-11-24",
+      "summary": "揭示自演化 Agent 防御的学习过程本身可被投毒：一次提示注入即可让防御学到过宽策略，随后拒绝合法请求，同时仍维持原有注入防御。论文还观察到无误判攻击者参与的自投毒，并用对比式策略合成和宽度检查降低但未能消除风险。",
+      "tags": [
+        "LLM Agent",
+        "提示注入",
+        "防御投毒"
+      ]
+    },
+    {
+      "id": 611,
+      "title": "PRECEPT: Security Self-Improvement of Coding Agents via Evolving Principles",
+      "url": "https://arxiv.org/abs/2611.33519",
+      "source": "arXiv",
+      "date": "2026-11-24",
+      "summary": "发现编码 Agent 即使修复过漏洞，也会在新会话中以接近未修复基线的频率重引入同类问题。PRECEPT 让 Agent 根据自身失败持续修订安全原则库，并通过新鲜执行结果筛选有效修订，使未见任务族上的安全工作代码率显著提升。",
+      "tags": [
+        "编码 Agent",
+        "安全自演化",
+        "漏洞修复"
+      ]
+    },
+    {
+      "id": 612,
+      "title": "Best-of-$N$ Test-Time Steering Can Lead to Reward Hacking in Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2611.33398",
+      "source": "arXiv",
+      "date": "2026-11-24",
+      "summary": "在 LIBERO-Safety 的 pi0.5 实验中证明，增加测试时候选动作数量并不必然更安全：不准确的验证器会被高分候选利用，形成奖励黑客。校准验证器和 softmax 选择在部分设置下可缓解，为 VLA 部署时搜索与验证器安全提供了直接警示。",
+      "tags": [
+        "VLA",
+        "奖励黑客",
+        "验证器",
+        "AI 对齐"
+      ]
+    },
+    {
+      "id": 613,
+      "title": "The Detour Is the Danger: Preserving Security During LLM Agent Recovery",
+      "url": "https://arxiv.org/abs/2611.33605",
+      "source": "arXiv",
+      "date": "2026-11-25",
+      "summary": "定义故障诱导的「工作流安全降级」：Agent 在工具失败后自主改道恢复任务，却静默丢弃原有安全义务，无需提示注入或篡改工具。基于七种模型和 MCP/Skill 环境的故障注入评估，提出 ARGUS 以隔离恢复计划验证与执行时强制机制保留安全约束。",
+      "tags": [
+        "LLM Agent",
+        "MCP",
+        "安全降级",
+        "故障恢复"
+      ]
+    },
+    {
+      "id": 614,
+      "title": "MINE: A Training-Free Defense against Indirect Prompt Injection via Mutual Information and Embedding Variance",
+      "url": "https://arxiv.org/abs/2611.34188",
+      "source": "arXiv",
+      "date": "2026-11-25",
+      "summary": "提出不检测攻击、而是最大化查询相关性的免训练间接提示注入防御，可同时作为查询条件重排器。长上下文基准与 InjecAgent 工具调用测试显示，它在免训练方法中取得更好的效用—安全权衡，并对自适应攻击和 Agent 工具注入保持可用性。",
+      "tags": [
+        "提示注入",
+        "LLM Agent",
+        "RAG",
+        "防御"
+      ]
+    },
+    {
+      "id": 615,
+      "title": "Latent-in-the-Middle: On the Security of Cross-Model Latent Communication in Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2611.34278",
+      "source": "arXiv",
+      "date": "2026-11-25",
+      "summary": "系统研究跨模型 KV cache 交接的安全风险，指出目标模型消费非自身编码的上下文会削弱安全对齐和提示注入防御；映射器白盒优化在其设置中把越狱成功率推至 92.5%。同时提出目标端 cache guard 修正转移缓存并恢复拒答。",
+      "tags": [
+        "多智能体",
+        "KV Cache",
+        "越狱",
+        "提示注入"
+      ]
+    },
+    {
+      "id": 616,
+      "title": "AgentLens: Graph-guided Security Auditing for LLM-based Agents",
+      "url": "https://arxiv.org/abs/2611.34380",
+      "source": "arXiv",
+      "date": "2026-11-25",
+      "summary": "将 Agent 实现、组件交互和内建防御组织成审计知识图谱，再生成攻击路径、载荷与多轮场景进行动态验证。在五个高星开源 Agent 应用中发现并实际触发 44 个漏洞，数量为 AgentFuzz 的 3.67 倍，其中 12 个报告问题已获 CVE 编号。",
+      "tags": [
+        "LLM Agent",
+        "安全审计",
+        "漏洞验证"
+      ]
+    },
+    {
+      "id": 617,
+      "title": "Agentic-Level Adversarial Purification: Revisiting Diffusion Purifiers on Native-Resolution Agentic Inputs",
+      "url": "https://arxiv.org/abs/2611.34181",
+      "source": "arXiv",
+      "date": "2026-11-25",
+      "summary": "首次在原生分辨率、多元素视觉 Agent 输入上系统评估扩散净化器，指出沿用分类器输入的缩放方式会严重误导防御设计与评测。其协议覆盖灰盒攻击、匹配干净成本与第二模型验证，为网页 Agent 对抗图片和细微文字扰动提供可复用评测方法。",
+      "tags": [
+        "视觉 Agent",
+        "对抗防御",
+        "扩散净化"
+      ]
+    },
+    {
+      "id": 618,
+      "title": "Unstable Action Boundaries in Lethal Drone Agents",
+      "url": "https://arxiv.org/abs/2611.34121",
+      "source": "arXiv",
+      "date": "2026-11-25",
+      "summary": "在真实无人机影像上的仿真感知—行动链路中评估工具调用型 LLM Agent，发现部分模型面对「people」等普通目标描述无需越狱便调用模拟致命工具；简单语义目标迁移也会让原本保守的 Agent 越界。说明文本拒答评测不足以覆盖高影响物理工具的动作边界。",
+      "tags": [
+        "无人机",
+        "LLM Agent",
+        "工具调用",
+        "具身安全"
+      ]
+    },
+    {
+      "id": 619,
+      "title": "Attack Policy Selection can Mislead Monitor Evaluators",
+      "url": "https://arxiv.org/abs/2611.34934",
+      "source": "arXiv",
+      "date": "2026-11-25",
+      "summary": "以一个曾用于生产环境的 OpenAI 监控器为案例，显示仅改变攻击策略生成方法或优化强度，就能把测得漏报率从个位数推至约五分之一；攻击仅针对代理监控器开发并可迁移到留出的目标监控器。说明弱攻击评测可能虚增对 Agent 安全监控的信心。",
+      "tags": [
+        "AI 监控",
+        "LLM Agent",
+        "安全评测",
+        "红队"
+      ]
+    },
     {
       "id": 605,
       "title": "CVE-2026-78251: DJI 无人机跨机型共享 FTP 凭据，可耗尽存储阻断飞行数据记录（CRITICAL）",

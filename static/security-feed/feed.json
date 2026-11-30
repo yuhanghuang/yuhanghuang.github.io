@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-11-30T09:10:07+08:00",
+  "updatedAt": "2026-11-30T10:35:37+08:00",
   "items": [
+    {
+      "title": "What is Your Robot Doing? Fingerprinting Legged Robot Movements from Encrypted Traffic",
+      "url": "https://doi.org/10.1145/3847353.3847505",
+      "source": "CPSIoTSec '26",
+      "date": "2026-11-14",
+      "summary": "CPSIoTSec '26 会议论文提出被动流量分析攻击：通过 Unitree Go2 与 G1 同厂商手机 App 之间的加密通信推断腿式机器人正在执行的物理移动，说明 TLS 无法掩盖机器人操作被行为指纹与监控的侧信道风险。论文于 2026-11-14 在线发布，页码 42–53。",
+      "tags": [
+        "机器人安全",
+        "侧信道",
+        "流量分析",
+        "Unitree"
+      ],
+      "id": 620
+    },
     {
       "id": 608,
       "title": "FlipVLA: Backdoor Attacks on Vision-Language-Action(VLA) Models Only Through Bit Flips",

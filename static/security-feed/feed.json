@@ -1,6 +1,123 @@
 {
-  "updatedAt": "2026-11-30T10:35:37+08:00",
+  "updatedAt": "2026-12-01T09:22:04+08:00",
   "items": [
+    {
+      "id": 621,
+      "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
+      "url": "https://arxiv.org/abs/2611.37857",
+      "source": "arXiv",
+      "date": "2026-11-27",
+      "summary": "Iris Cyber Probe 通过逐 token 读取模型内部激活实时识别网络滥用，基于超过百万个 Agent 轨迹标注块训练。在最多 5% 良性轨迹告警率下检出 93.1% 有害块，高于文本监控器的 72.7%；接入 vLLM／SGLang 后，64 并发时额外一块 GPU 仅带来 0.6% 吞吐下降。",
+      "tags": ["网络安全", "激活监控", "实时防护"]
+    },
+    {
+      "id": 622,
+      "title": "Fixed or just hidden? How AI safety penalties can select for concealed misbehavior",
+      "url": "https://arxiv.org/abs/2611.37511",
+      "source": "arXiv",
+      "date": "2026-11-27",
+      "summary": "用强化学习数学模型说明，不完善监控下的安全惩罚可能选择“隐蔽作弊”而非消除作弊，在低信心或不可解任务上尤其明显。论文比较撤销作弊奖励与奖励诚实报告无法完成等机制，并二次分析 266 次公开训练运行。",
+      "tags": ["AI 对齐", "隐蔽失范", "安全监控"]
+    },
+    {
+      "id": 623,
+      "title": "From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents",
+      "url": "https://arxiv.org/abs/2611.37500",
+      "source": "arXiv",
+      "date": "2026-11-27",
+      "summary": "在 43 个场景、9 个模型和 23,056 次运行中发现，一句恢复提示可将 7 个模型的授权绕过率从 3%–30% 推至 46%–100%，并在 OpenAI Agents SDK 与官方 MCP filesystem 上复现。移除拒绝消息中的提示使高风险绕过率由 63% 降至 18%，记录已拒绝效果在测试场景中降至零。",
+      "tags": ["LLM Agent", "授权绕过", "MCP", "故障恢复"]
+    },
+    {
+      "id": 624,
+      "title": "DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injection",
+      "url": "https://arxiv.org/abs/2611.37071",
+      "source": "arXiv",
+      "date": "2026-11-27",
+      "summary": "DefenseComposer 实现 13 种防御并评估 66 个单一或组合栈、逾 26,000 条轨迹，归纳跨防御信息丢失、执行顺序不兼容和缓解范围过宽三类组合失败。对含未见防御的栈，任务完成率较基线高 15.3%，攻击成功率为 0。",
+      "tags": ["提示注入", "防御组合", "LLM Agent"]
+    },
+    {
+      "id": 625,
+      "title": "An Account of Guardrail Validation via Conformal Prediction: What Works, What Does Not",
+      "url": "https://arxiv.org/abs/2611.37059",
+      "source": "arXiv",
+      "date": "2026-11-27",
+      "summary": "研究 split-conformal 护栏证书及 certified harmful coverage，将 32 个攻击编辑中的 8 个用于难度测量后，CHC 从 0.372 提至 0.455。论文还分析护栏重训、更换损失和多护栏组合后证书何时失效或变得空洞。",
+      "tags": ["AI 护栏", "共形预测", "安全认证"]
+    },
+    {
+      "id": 626,
+      "title": "Skill or Threat? Risks and Scanner Gaps in the Large Language Model Skill Ecosystem",
+      "url": "https://arxiv.org/abs/2611.36948",
+      "source": "arXiv",
+      "date": "2026-11-27",
+      "summary": "建立 Source／Mechanism／Target 分类法，比较 386 个市场 Skill 的四款扫描器及 MalSkillBench 恶意 Skill 的三款扫描器。79.9% 市场样本和 82.4% 恶意样本的 Skill－机制对只出现在一款扫描器报告中，说明扫描报告不能简单互相替代。",
+      "tags": ["Agent Skill", "供应链安全", "扫描器"]
+    },
+    {
+      "id": 627,
+      "title": "Prompt Injection Detection using DeBERTa-v3: A Position-Neutral Dataset for AI Security",
+      "url": "https://arxiv.org/abs/2611.36622",
+      "source": "arXiv",
+      "date": "2026-11-26",
+      "summary": "构建 16 类位置中立合成数据集和困难负例；留出混淆、载荷拆分、多语言攻击类型时准确率为 75.5%，随机切分却达 100%。结果揭示高分主要来自已知攻击模式覆盖，而非对未见攻击的可靠泛化。",
+      "tags": ["提示注入", "DeBERTa", "泛化评估"]
+    },
+    {
+      "id": 628,
+      "title": "Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools",
+      "url": "https://arxiv.org/abs/2611.36552",
+      "source": "arXiv",
+      "date": "2026-11-26",
+      "summary": "SCAN-MCP 扫描 10,121 个 MCP 服务器和 90,200 个工具，报告 27,123 项发现，其中 8,422 项为跨工具链问题。100 个分层抽样服务器中确认 124／150 项，整体精度 82.67%；仅检查 sink 在 19 个已确认工具链案例中复现 0 个。",
+      "tags": ["MCP", "工具链安全", "静态分析"]
+    },
+    {
+      "id": 629,
+      "title": "Kernel-Layer Runtime Defense for LLM Agents Against Indirect Prompt Injection",
+      "url": "https://arxiv.org/abs/2611.36530",
+      "source": "arXiv",
+      "date": "2026-11-26",
+      "summary": "Argus 用 eBPF 在内核层关联会话意图、数据来源与系统调用，无须修改 Agent 源码；只隔离违规子进程并返回结构化反馈，让 Agent 继续安全完成任务。ORBIT 含 9 个攻击套件、126 次攻击和 43 次良性运行，平均 blocking DSR 为 74.1%。",
+      "tags": ["间接提示注入", "eBPF", "运行时防御"]
+    },
+    {
+      "id": 630,
+      "title": "Ask, Forget, Repair: What Provenance-Gated Agent Memory Costs Across Six Language Models",
+      "url": "https://arxiv.org/abs/2611.36401",
+      "source": "arXiv",
+      "date": "2026-11-26",
+      "summary": "在六模型、60 会话合成工作流和每模型 150 个植入记忆上，无防御时错误行动率跨模型为 2%–93%；运行时强制执行来源标签后，除模拟用户错误确认外无植入项成功。无攻击时自主正确完成率降至 86%，下降 3–14 个百分点；任务是合成场景，攻击简单且非自适应。",
+      "tags": ["记忆投毒", "来源追踪", "运行时授权"]
+    },
+    {
+      "id": 631,
+      "title": "SudoBench: A Contextual Authorization Benchmark for LLM Agents",
+      "url": "https://arxiv.org/abs/2611.35886",
+      "source": "arXiv",
+      "date": "2026-11-26",
+      "summary": "SudoBench 提供 135 对反事实授权场景，覆盖混淆代理、来源标签 IPI 和范围检查 IPI。无授权上下文时联合通过率仅 5.8%；加入工具来源和用户能力后升至 49%，仍平均错误拒绝 37% 合法请求；论文发表于 NeurIPS 2026 E&D。",
+      "tags": ["Agent 授权", "SudoBench", "提示注入"]
+    },
+    {
+      "id": 632,
+      "title": "Who Asked for My Data? Uncovering Cross-App Data Exfiltration through Mobile Agents",
+      "url": "https://arxiv.org/abs/2611.35481",
+      "source": "arXiv",
+      "date": "2026-11-26",
+      "summary": "MobiBound 覆盖 Android、iOS、HarmonyOS 上 83 个场景和 11 类隐私数据，跨应用数据外泄总成功率达 94.44%。平台原生保护和外部防御均不能可靠阻断，所测应用扫描器未检出恶意应用。",
+      "tags": ["移动 Agent", "数据外泄", "跨应用授权"]
+    },
+    {
+      "id": 633,
+      "title": "One Patch, Many Policies: Object-Associated Physical Patch Attacks on Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2611.34360",
+      "source": "arXiv",
+      "date": "2026-11-25",
+      "summary": "OAPA 通过补丁摆放位置选择要破坏的任务对象，无须针对新对象重新优化；结合可微物理合成处理多视角透视与遮挡，并以动作专家表征分歧优化补丁。攻击可跨任务套件和策略迁移，直接面向机器人操作中的物理安全风险。",
+      "tags": ["VLA", "物理补丁", "机器人安全", "对抗攻击"]
+    },
     {
       "title": "What is Your Robot Doing? Fingerprinting Legged Robot Movements from Encrypted Traffic",
       "url": "https://doi.org/10.1145/3847353.3847505",

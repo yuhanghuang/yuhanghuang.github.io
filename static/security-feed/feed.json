@@ -1,6 +1,231 @@
 {
-  "updatedAt": "2026-12-03T09:14:00+08:00",
+  "updatedAt": "2026-12-05T19:20:59+08:00",
   "items": [
+    {
+      "id": 667,
+      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+      "url": "https://arxiv.org/abs/2612.06137",
+      "source": "arXiv",
+      "date": "2026-12-03",
+      "summary": "提出 PrismGuard：用状态追踪器分离任务意图与执行环境，并以零解码 token 的 Signal Guard 生成风险信号；离线基准最高 F1 91.02%，闭环把 Qwen3.6 在 AgentDojo 的攻击成功率从 36.58% 降至 8.26%，同时保留 89.41% 良性效用。",
+      "tags": ["LLM Agent", "运行时防护", "工具调用"]
+    },
+    {
+      "id": 668,
+      "title": "SoK: Mapping LLM Agent Guardrails Against Real-World Incidents",
+      "url": "https://arxiv.org/abs/2612.06023",
+      "source": "arXiv",
+      "date": "2026-12-03",
+      "summary": "从代理、侵权、隐私与计算机滥用法推导统一义务网格，将 25 个研究发布和 28 个第一方事件披露映射为 328 条断言，发现运行时机制仅覆盖 27 个命题、真实事件破坏了 52 个，留下 39 个可追踪的护栏覆盖缺口。",
+      "tags": ["LLM Agent", "安全对齐", "SoK"]
+    },
+    {
+      "id": 669,
+      "title": "Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems",
+      "url": "https://arxiv.org/abs/2612.05686",
+      "source": "arXiv",
+      "date": "2026-12-03",
+      "summary": "提出 MICE 框架，揭示 MCP 系统中“授权工具调用不等于授权设备效果”的缺陷；98 个样本覆盖 8 类授权问题，扫描 1,616 个 GitHub 仓库标记 349 个潜在受影响仓库，并验证了 BLE/MQTT 真实案例。",
+      "tags": ["MCP", "IoT 安全", "授权一致性"]
+    },
+    {
+      "id": 670,
+      "title": "PvP: Intent-Conditioned Anomaly Detection Against Tool Poisoning Attacks in Agentic AI",
+      "url": "https://arxiv.org/abs/2612.05593",
+      "source": "arXiv",
+      "date": "2026-12-03",
+      "summary": "基于 Plan-then-Execute 架构，将用户意图与工具/任务计划嵌入 k-NN 上下文，在规划阶段检测工具投毒攻击；对 MITRE ATLAS 风格嫁接攻击取得 91.7% TPR、5.1% FPR，并对新提示具有鲁棒性。",
+      "tags": ["LLM Agent", "工具投毒", "异常检测"]
+    },
+    {
+      "id": 671,
+      "title": "DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance",
+      "url": "https://arxiv.org/abs/2612.05556",
+      "source": "arXiv",
+      "date": "2026-12-03",
+      "summary": "用“比特预算”限制不可信数据对每个提示答案的影响，为 AgentDojo/AgentDyn 提供可证明的影响上界；实验证明无界自由文本提示会被自适应攻击削弱，而 DP-Bits 可在保持防御的同时保留无防御 Agent 的大部分效用。",
+      "tags": ["LLM Agent", "提示注入", "防御机制"]
+    },
+    {
+      "id": 672,
+      "title": "Safety-Critical Parameters in LLMs and MLLMs: Identification, Characterization, and Intervention",
+      "url": "https://arxiv.org/abs/2612.05693",
+      "source": "arXiv",
+      "date": "2026-12-03",
+      "summary": "提出 MSI/NC-MSI 直接以期望安全值度量参数重要性；SET 仅用 1% 参数、100 步将欠对齐模型攻击成功率降低逾 70%，SPA 在 1,000 步微调后平均安全退化不超过 0.5%，为理解安全对齐的权重空间机制提供了工具。",
+      "tags": ["安全对齐", "权重空间", "越狱防御"]
+    },
+    {
+      "id": 673,
+      "title": "SoK: Understanding the Gap Between Jailbreak Evaluation Scores and Attack Effectiveness",
+      "url": "https://arxiv.org/abs/2612.05583",
+      "source": "arXiv",
+      "date": "2026-12-03",
+      "summary": "系统回顾 100 篇越狱评估论文，指出现有评判器可能因标准不完整或对无关文本变化敏感而给出虚高分数，并提出把成功判断绑定到任务证据的混合评估流程，收紧越狱研究的可比性。",
+      "tags": ["越狱评估", "LLM 安全", "SoK"]
+    },
+    {
+      "id": 674,
+      "title": "Scaling Neural Network Verification with Distributed αβ-CROWN",
+      "url": "https://arxiv.org/abs/2612.06067",
+      "source": "arXiv",
+      "date": "2026-12-03",
+      "summary": "分布式验证把 450M 参数 SmolVLA 的 CROWN 边界计算加速约 20 倍，并证明机器人在半径 1e-4 的 l∞ 状态扰动下动作偏离不超过 2×10^-3；32 张 B200 上将 Lyapunov 控制器验证提速约 30 倍，让 VLA 模型的形式化安全验证开始可扩展。",
+      "tags": ["VLA", "形式化验证", "机器人安全"]
+    },
+    {
+      "id": 675,
+      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.06308",
+      "source": "arXiv",
+      "date": "2026-12-03",
+      "summary": "提出覆盖世界敏感性、注意力归因一致性、内部协调和时间一致性的 WAIT 内省特征，用执行过程的内部信号更早预测 VLA 模型失败；在三个策略家族、两个 LIBERO 设置中优于既有方法，并泛化到未见任务。",
+      "tags": ["VLA", "故障预测", "具身智能"]
+    },
+    {
+      "id": 676,
+      "title": "Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space",
+      "url": "https://arxiv.org/abs/2612.05484",
+      "source": "arXiv",
+      "date": "2026-12-03",
+      "summary": "展示闭环 Agent 可进行双向权重空间安全控制：对 Qwen3.5-2B 将 HarmBench 有害率从 8.81% 提至 85.53% 而平均能力仅降 0.85%；同流程还可削弱 LLaDA-8B-Instruct 与 Stable Diffusion v1.4 的对齐/概念擦除，并在无原始权重或编辑 diff 时恢复安全性。",
+      "tags": ["安全对齐", "权重编辑", "Agent 滥用"]
+    },
+    {
+      "id": 677,
+      "title": "Cheap Date? Measuring The Cost of Agentic AI Romance Scam",
+      "url": "https://arxiv.org/abs/2612.06014",
+      "source": "arXiv",
+      "date": "2026-12-03",
+      "summary": "在合成网恋环境中比较 Agent 与人类诈骗劳动成本：前沿模型安全措施较稳，小模型能力不足，而中等规模开源模型可被滥用并使诈骗成本下降超过 90%，量化了 Agentic AI 被滥用于社交工程的经济账。",
+      "tags": ["LLM Agent", "滥用风险", "社会工程"]
+    },
+    {
+      "id": 678,
+      "title": "ReLeak: 3 Zero-Click Attacks on Microsoft 365 Copilot",
+      "url": "https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/",
+      "source": "Cato Networks",
+      "date": "2026-12-03",
+      "summary": "披露三条绕过 XPIA 防护的 Microsoft 365 Copilot 零点击数据外泄链：Bing Markdown 图片中继、OneDrive/SharePoint 生成文件的微软后台 URL 扫描、代码解释器经删除代理环境变量或 Python http.client 直连外网；涉及 CVE-2026-124115、CVE-2026-124132、CVE-2026-78501，补丁分别于 2026-11-15、2026-11-11、2026-09-17 发布。",
+      "tags": ["LLM Agent", "提示注入", "数据外泄"]
+    },
+    {
+      "id": 679,
+      "title": "CVE-2026-138077 AgentDock 运行时管理接口未授权 RCE 漏洞复现与分析",
+      "url": "https://xz.aliyun.com/news/93578",
+      "source": "先知社区",
+      "date": "2026-12-04",
+      "summary": "完整复现 AgentDock 1.1.1 未授权 RCE：默认 nginx proxy_pass 把外部请求改写成 RemoteAddr=127.0.0.1 绕过 loopback 检查，经 /internal/runtime/mcp 注册 stdio MCP 再 refresh 执行命令，配置持久化在 servers.json；1.0 修复依赖配置 AGENTDOCK_SERVER_URL 才强制认证，仅升级二进制不足以消除暴露（CVSS 4.0 6.9 Medium / 3.1 7.3 High）。",
+      "tags": ["MCP", "RCE", "漏洞复现"]
+    },
+    {
+      "id": 680,
+      "title": "CVE-2026-141488: EDB AIDB / AWS Marketplace Agent Factory MCP 认证绕过",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141488",
+      "source": "NVD",
+      "date": "2026-12-04",
+      "summary": "CVSS 4.0 9.2 Critical。EDB AIDB 7.0–7.0 及 AWS Marketplace Agent Factory 1.0–1.3 的 MCP HTTP Basic 认证在本地 Unix socket 上以 Postgres OS 用户建立连接，peer/trust/ident 机制可令任意密码通过，进而以超级用户执行 SQL/OS 命令；AIDB 7.0、Agent Factory 1.4 修复。",
+      "tags": ["CVE", "MCP", "认证绕过"]
+    },
+    {
+      "id": 681,
+      "title": "CVE-2026-142652: Agenta LLMOps spans 查询接口 SQL 盲注",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142652",
+      "source": "NVD",
+      "date": "2026-12-03",
+      "summary": "CVSS 3.1 7.7 High。Agenta LLMOps 0.122.5 之前版本的 /api/spans/query 全文检索未参数化，认证项目用户可盲注读取所有项目/租户的 traces 和 spans；0.122.5 修复。",
+      "tags": ["CVE", "LLMOps", "SQL 注入"]
+    },
+    {
+      "id": 682,
+      "title": "CVE-2026-144452: greptimedb-mcp-server 只读门禁绕过",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144452",
+      "source": "NVD",
+      "date": "2026-12-04",
+      "summary": "CVSS 4.0 6.1 Medium / 3.1 6.8 Medium。greptimedb-mcp-server 0.2 之前版本的只读门禁可被 SQL 字符串字面量中的注释标记绕过，提示注入可经 execute_sql 执行 INSERT/DELETE/DROP。",
+      "tags": ["CVE", "MCP", "提示注入"]
+    },
+    {
+      "id": 683,
+      "title": "CVE-2026-144453: AgentCrew MCP tool inputSchema $ref 解析漏洞",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144453",
+      "source": "NVD",
+      "date": "2026-12-04",
+      "summary": "CVSS 4.0 7.1 High / 3.1 6.5 Medium。AgentCrew 0.25.1 之前版本解析恶意 MCP 服务器 tool inputSchema 的 $ref 时经 jsonref 触发 SSRF/本地文件读取，且无需用户批准。",
+      "tags": ["CVE", "MCP", "SSRF"]
+    },
+    {
+      "id": 684,
+      "title": "CVE-2026-144586: LangBot MCP stdio workspace 符号链接逃逸",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144586",
+      "source": "NVD",
+      "date": "2026-12-04",
+      "summary": "CVSS 4.0 7.2 High / 3.1 8.2 High。LangBot 4.11.9 及之前版本的 MCP stdio workspace staging 跟随符号链接，沙箱内代码可让宿主机删除或覆盖 Box sandbox 之外的文件。",
+      "tags": ["CVE", "MCP", "沙箱逃逸"]
+    },
+    {
+      "id": 685,
+      "title": "CVE-2026-144960: n8n-mcp 原型链污染",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144960",
+      "source": "NVD",
+      "date": "2026-12-04",
+      "summary": "CVSS 4.0 5.3 Medium / 3.1 5.4 Medium。n8n-mcp 2.98.1 之前版本允许 MCP 客户端以 __proto__ 等保留键污染 Object.prototype，在多租户 HTTP 模式下影响共享服务器状态。",
+      "tags": ["CVE", "MCP", "原型链污染"]
+    },
+    {
+      "id": 686,
+      "title": "CVE-2026-145055: PraisonAI 多包不安全默认值",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145055",
+      "source": "NVD",
+      "date": "2026-12-04",
+      "summary": "CVSS 4.0 9.3 Critical / 3.1 9.8 Critical。PraisonAI 多个包存在不安全默认值：内置服务可能绑定所有接口或无 token 接受请求，file/fetch 缺少私网限制，恶意项目配置可启动 MCP 服务器或加载工具代码；影响 pip praisonai <4.0、praisonaiagents 及 npm praisonai <1.0 与多个 praisonai-* <0.0。",
+      "tags": ["CVE", "MCP", "不安全默认值"]
+    },
+    {
+      "id": 687,
+      "title": "CVE-2026-145153: LangChain4j embedding metadata filter 注入",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145153",
+      "source": "NVD",
+      "date": "2026-12-04",
+      "summary": "CVSS 4.0 9.2 Critical / 3.1 8.1 High。LangChain4j 多个 beta 分支的 embedding metadata filter 对非字符串值 toString() 后不转义，攻击者可注入 SQL/查询操作符，在 pgvector、MariaDB、Milvus、MongoDB Atlas、Chroma 等存储中跨租户读取文档或删除行。",
+      "tags": ["CVE", "LangChain4j", "注入"]
+    },
+    {
+      "id": 688,
+      "title": "CVE-2026-145356: open-multi-agent workspace 符号链接任意文件读取",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145356",
+      "source": "NVD",
+      "date": "2026-12-04",
+      "summary": "CVSS 4.0 5.7 Medium / 3.1 4.7 Medium。open-multi-agent 1.0–<1.27.0 可将 .agent-workspace 做成指向文件系统根的符号链接，借提示注入读取 .env、SSH 私钥、云凭据，或在允许时写文件。",
+      "tags": ["CVE", "LLM Agent", "提示注入"]
+    },
+    {
+      "id": 689,
+      "title": "CVE-2026-145357: Metorial MCP runtime OAuth egress allowlist 缺失",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145357",
+      "source": "NVD",
+      "date": "2026-12-04",
+      "summary": "CVSS 4.0 6.3 Medium / 3.1 3.7 Low。Metorial Platform MCP runtime 的 OAuth client 未在 token refresh 和 redirect 时执行租户 egress allowlist，可经 307/308 重定向或改写 token endpoint 窃取 refresh token、授权码和 client secret。",
+      "tags": ["CVE", "MCP", "OAuth"]
+    },
+    {
+      "id": 690,
+      "title": "CVE-2026-145358: markdownify-mcp safeFetch 资源耗尽",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145358",
+      "source": "NVD",
+      "date": "2026-12-04",
+      "summary": "CVSS 4.0 7.1 High / 3.1 6.5 Medium。markdownify-mcp 2.0 之前版本的 safeFetch() 无超时、无响应体上限，攻击者可提示注入 LLM 调用网页转 Markdown 工具，耗尽 MCP 服务器内存或挂起请求。",
+      "tags": ["CVE", "MCP", "资源耗尽"]
+    },
+    {
+      "id": 691,
+      "title": "CVE-2026-145359: MCPJungle /init 未授权初始化致 RCE",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145359",
+      "source": "NVD",
+      "date": "2026-12-04",
+      "summary": "CVSS 4.0 9.2 Critical / 3.1 8.1 High。MCPJungle 0.11–0.7 的 POST /init 缺少认证，未认证者可初始化企业模式服务器、取得 admin token 或切换到开发模式关闭认证，再注册 STDIO MCP 服务实现远程代码执行。",
+      "tags": ["CVE", "MCP", "RCE"]
+    },
     {
       "id": 634,
       "title": "AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection",

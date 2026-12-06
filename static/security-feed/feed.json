@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-05T19:20:59+08:00",
+  "updatedAt": "2026-12-06T09:04:29+08:00",
   "items": [
+    {
+      "id": 692,
+      "title": "CVE-2026-145566: SiYuan 解压接口 / MCP unzip 工具 zip 炸弹致磁盘耗尽",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145566",
+      "source": "NVD",
+      "date": "2026-12-05",
+      "summary": "CVSS 4.0 6.8 Medium / 3.1 5.5 Medium。SiYuan 3.9.0-alpha.14 之前版本的 /api/archive/unzip 接口及 MCP unzip 工具解压 zip 炸弹时可耗尽磁盘：攻击者在工作区放置小型高压缩比 ZIP，由受害者或 AI Agent 解压后写入数十 GB 数据，使工作区不可用；3.9.0-alpha.14 修复。",
+      "tags": ["CVE", "MCP", "资源耗尽"]
+    },
     {
       "id": 667,
       "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",

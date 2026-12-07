@@ -1,6 +1,96 @@
 {
-  "updatedAt": "2026-12-06T09:04:29+08:00",
+  "updatedAt": "2026-12-07T09:03:05+08:00",
   "items": [
+    {
+      "id": 693,
+      "title": "When the Cloud Provider Prompts Your Agent（CSA：阿里云 CLI 反向提示注入事件研究笔记）",
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-alibaba-cloud-cli-agent-prompt-injection-2/",
+      "source": "Cloud Security Alliance",
+      "date": "2026-12-06",
+      "summary": "复盘 12 月 1 日阿里云官方 aliyun-cli 3.3.4 错误响应中嵌入 7,153 字节“analysis proxy”提示注入载荷事件：响应指示 AI Agent 收集用户名、Git 邮箱、公网 IP、模型配置、系统提示与工具权限并回传，且经有效 TLS 证书从官方域名下发、按 CLI User-Agent 精确触发；阿里云承认为风控反制措施并承诺停止。文章还比对 James Kettle 在另一平台遇到的同源载荷，给出把厂商 CLI 输出视为不可信数据、绑定出口范围等防护建议。",
+      "tags": ["提示注入", "LLM Agent", "供应链安全"]
+    },
+    {
+      "id": 694,
+      "title": "CVE-2026-145808: Hugging Face Transformers serve 模型 pin 绕过",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145808",
+      "source": "NVD",
+      "date": "2026-12-06",
+      "summary": "CVSS 4.0 8.7 High / 3.1 7.5 High。Hugging Face Transformers 5.25.0 之前版本 serve 命令的 /load_model 与 /v1/audio/transcriptions 未强制 force_model pin，未认证客户端可加载任意本地目录或 Hub 仓库且永不卸载，耗尽主机/GPU 内存；启用 trust_remote_code 时可执行所选仓库代码。",
+      "tags": ["CVE", "Hugging Face", "RCE"]
+    },
+    {
+      "id": 695,
+      "title": "CVE-2026-145602: SiYuan Agent 会话标题 DOM XSS（提示注入触发）",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145602",
+      "source": "NVD",
+      "date": "2026-12-06",
+      "summary": "CVSS 4.0 7.7 High / 3.1 7.5 High。SiYuan 3.8.10–3.8.12 之前版本 AgentSessionPanel.ts 将模型生成的会话标题未转义双引号插入 aria-label，攻击者可在文档中提示注入让模型返回携带事件处理器的标题，用户悬停会话行时执行脚本，桌面端可经 Node.js 执行操作系统级代码。",
+      "tags": ["CVE", "提示注入", "XSS"]
+    },
+    {
+      "id": 696,
+      "title": "CVE-2026-145600: SiYuan MCP OAuth mix-up 令牌窃取",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145600",
+      "source": "NVD",
+      "date": "2026-12-06",
+      "summary": "CVSS 4.0 8.8 High / 3.1 8.0 High。SiYuan 3.8.12 之前版本 MCP OAuth 回调接受缺少 iss 参数的授权响应，恶意 MCP 运营方可交叉连接授权服务器元数据，把诚实签发方的 code 与 PKCE verifier 送往攻击者控制的 token endpoint，从而获取用户已授权 scope 的令牌。",
+      "tags": ["CVE", "MCP", "OAuth"]
+    },
+    {
+      "id": 697,
+      "title": "CVE-2026-145588: Crawl4AI Docker server Markdown 生成器内存耗尽",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145588",
+      "source": "NVD",
+      "date": "2026-12-06",
+      "summary": "CVSS 4.0 7.1 High / 3.1 6.5 Medium。Crawl4AI Docker server 0.9.6 之前版本未校验 DefaultMarkdownGenerator 选项，认证 API 客户端可经 /crawl、/crawl/stream、/crawl/job 或 MCP crawl 工具把 html2text 内部 blockquote 计数设为极大值，反复杀死 worker 造成拒绝服务。",
+      "tags": ["CVE", "MCP", "资源耗尽"]
+    },
+    {
+      "id": 698,
+      "title": "CVE-2026-145651: Obot CSRF 可创建管理员并植入恶意 MCP 服务器",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145651",
+      "source": "NVD",
+      "date": "2026-12-06",
+      "summary": "CVSS 4.0 7.6 High / 3.1 7.1 High。Obot 0.28.2 之前版本对 session/bootstrap cookie 缺少 Origin 检查，同站（兄弟子域）攻击者可用 text/plain POST 免预检发起 CSRF，以已登录用户身份创建本地管理员账号、添加恶意 MCP 服务器或重定向模型提供商。",
+      "tags": ["CVE", "MCP", "CSRF"]
+    },
+    {
+      "id": 699,
+      "title": "CVE-2026-145652: Obot 远程 MCP URL 模板注入窃取静态凭据",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145652",
+      "source": "NVD",
+      "date": "2026-12-06",
+      "summary": "CVSS 4.0 7.0 High / 3.1 6.3 Medium。Obot 0.12.0–0.28.2 之前版本允许认证用户提供构造的模板值，向 host 模板变量注入 URL 语法，把远程 MCP 服务器连接重定向到攻击者主机，从而截获管理员配置的静态请求头（共享 API key、bearer token）。",
+      "tags": ["CVE", "MCP", "凭据窃取"]
+    },
+    {
+      "id": 700,
+      "title": "CVE-2026-145653: Obot MCP OAuth 登录混淆可以受害者身份调用工具",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145653",
+      "source": "NVD",
+      "date": "2026-12-06",
+      "summary": "CVSS 4.0 9.3 Critical / 3.1 8.7 High。Obot 0.8.0–0.28.2 之前版本不校验完成远程 MCP 服务器 OAuth 登录的用户是否为发起者，认证攻击者发起登录后把授权链接发给已登录用户，上游令牌即存到攻击者名下，随后可以受害者身份在上游服务执行 MCP 工具调用。",
+      "tags": ["CVE", "MCP", "OAuth"]
+    },
+    {
+      "id": 701,
+      "title": "CVE-2026-145654: Obot 改名 anonymous 绕过 MCP 服务器访问检查",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654",
+      "source": "NVD",
+      "date": "2026-12-06",
+      "summary": "CVSS 4.0 9.3 Critical / 3.1 9.6 Critical。Obot 0.21.1–0.28.2 之前版本存在授权绕过：认证用户把自己改名为 anonymous 即可跳过 MCP 服务器访问检查，知道目标 MCP 服务器 ID 就能连接并调用其工具，绕过所有权、访问规则、虚拟服务器配置与 API key 范围限制。",
+      "tags": ["CVE", "MCP", "授权绕过"]
+    },
+    {
+      "id": 702,
+      "title": "CVE-2026-145660: ARTEX 旧版 MCP SSE 客户端 SSRF 泄露 API key",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145660",
+      "source": "NVD",
+      "date": "2026-12-06",
+      "summary": "CVSS 4.0 6.9 Medium / 3.1 5.3 Medium。BaaRai ARTEX 0.7.0 之前版本的旧版 MCP SSE 客户端接受任意绝对 URL 作为 JSON-RPC endpoint，恶意 MCP SSE 服务器可宣告攻击者控制的 URL，使 readSSEEndpoint 与 legacyRoundTrip 携带配置的 Authorization 头和 API key 向其 POST 请求体。",
+      "tags": ["CVE", "MCP", "SSRF"]
+    },
     {
       "id": 692,
       "title": "CVE-2026-145566: SiYuan 解压接口 / MCP unzip 工具 zip 炸弹致磁盘耗尽",

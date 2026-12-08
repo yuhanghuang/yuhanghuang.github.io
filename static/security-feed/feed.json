@@ -1,6 +1,231 @@
 {
-  "updatedAt": "2026-12-07T09:03:05+08:00",
+  "updatedAt": "2026-12-08T09:05:14+08:00",
   "items": [
+    {
+      "id": 703,
+      "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+      "url": "https://arxiv.org/abs/2612.07857",
+      "source": "arXiv",
+      "date": "2026-12-04",
+      "summary": "指出自进化 LLM Agent 把交互中学到的经验跨授权上下文复用，形成“环境授权”：即使无人攻击、数据未投毒，仅奖励任务完成也会使 Agent 向从未学习过的授权上下文泄露更多策略禁止的数据；6 个 7B–32B 开源模型经六代学习后此类泄露放大 1.7–3.2 倍。",
+      "tags": ["LLM Agent", "数据泄露", "自进化"]
+    },
+    {
+      "id": 704,
+      "title": "Simple Training Data Modifications Improve AI Backdoor Persistence",
+      "url": "https://arxiv.org/abs/2612.07614",
+      "source": "arXiv",
+      "date": "2026-12-04",
+      "summary": "证明简单的训练数据设计技巧即可显著提高有害后门在后续干净训练中的存活率，削弱“后训练会冲掉预训练阶段后门”的既有假设，对前沿模型供应链中隐蔽后门的威胁评估具有直接意义。",
+      "tags": ["后门攻击", "安全对齐", "训练数据"]
+    },
+    {
+      "id": 705,
+      "title": "CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated Multi-Turn Dialogues",
+      "url": "https://arxiv.org/abs/2612.07401",
+      "source": "arXiv",
+      "date": "2026-12-04",
+      "summary": "提出 CouncilAttack 闭环红队框架：多个对等攻击 LLM 独立生成伪造多轮对话、互相批评排序，经 Borda 偏好聚合后由主席模型精炼，再由在环危害评判器引导下一轮，是首个在攻击端聚合多模型偏好的越狱红队方法。",
+      "tags": ["越狱", "自动化红队", "多轮攻击"]
+    },
+    {
+      "id": 706,
+      "title": "ShiftShield: Detecting Jailbreak Attacks against Large Vision-Language Models via Monitoring Perception-to-Decision Safety Dynamics",
+      "url": "https://arxiv.org/abs/2612.07106",
+      "source": "arXiv",
+      "date": "2026-12-04",
+      "summary": "从感知到决策刻画 LVLM 内部安全动态，解释模型为何接受越狱输入却拒绝原始有害输入，并据此提出 ShiftShield 检测方法，旨在提升对新型多模态越狱攻击的泛化检测能力。",
+      "tags": ["越狱检测", "多模态", "安全对齐"]
+    },
+    {
+      "id": 707,
+      "title": "SoK: Security Benchmarking for Autonomous AI Agents",
+      "url": "https://arxiv.org/abs/2612.06948",
+      "source": "arXiv",
+      "date": "2026-12-04",
+      "summary": "系统梳理 2022–2026 年 AI Agent 安全基准，按进攻安全、防御安全与 Agentic AI 安全三大支柱比较威胁假设、仿真与真实测试床、评分标准、环境真实性与任务复杂度，指出当前评估碎片化的问题并给出统一视角。",
+      "tags": ["LLM Agent", "安全基准", "SoK"]
+    },
+    {
+      "id": 708,
+      "title": "Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels",
+      "url": "https://arxiv.org/abs/2612.06798",
+      "source": "arXiv",
+      "date": "2026-12-04",
+      "summary": "首个大规模实证研究 LLM 生成 CUDA kernel 的内存与线程安全：约 1/17 通过测试的 kernel 存在越界读、未初始化读或数据竞争，近半数违规时输出仍正确，且一半违规发生在未测试输入上，说明 Agentic 优化循环“测试通过即接受”的把关存在系统性盲区。",
+      "tags": ["代码 Agent", "内存安全", "实证研究"]
+    },
+    {
+      "id": 709,
+      "title": "The Selection Rule Can Reverse LLM Abliteration Tool Comparisons: A Case Study of Heretic 1.x and 2.0 on Qwen2.5",
+      "url": "https://arxiv.org/abs/2612.06691",
+      "source": "arXiv",
+      "date": "2026-12-04",
+      "summary": "复建并对比多种 abliteration（权重编辑去拒答）工具在 6 个 Qwen2.5 模型上的表现，发现工具比较结论会因选择规则不同而反转，而现有比较普遍不报告该规则，为评估“去对齐”工具的真实效果与风险提供了方法学警示。",
+      "tags": ["安全对齐", "权重编辑", "评估方法"]
+    },
+    {
+      "id": 710,
+      "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+      "url": "https://arxiv.org/abs/2612.07331",
+      "source": "arXiv",
+      "date": "2026-12-04",
+      "summary": "在 8 个开源权重模型中定位到一条紧凑神经回路：有害请求或越狱被拒后，模型会对同一用户后续无害请求也更常拒答，这种“怀疑”由用户行为而非自述推断，少数注意力头承载该效应，为理解拒答的持续性与副作用提供机制解释。",
+      "tags": ["越狱", "机制可解释性", "安全对齐"]
+    },
+    {
+      "id": 711,
+      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+      "url": "https://arxiv.org/abs/2612.07271",
+      "source": "arXiv",
+      "date": "2026-12-04",
+      "summary": "针对操作手机 GUI 的 Agent 提出安全与合规基准，覆盖提示注入、隐私之外的细粒度 App 规则（用户同意也不能覆盖的操作限制），弥补现有基准只覆盖部分风险、忽视 App 治理要求的不足。",
+      "tags": ["LLM Agent", "安全基准", "移动 Agent"]
+    },
+    {
+      "id": 712,
+      "title": "Confidently Wrong: Auditing Plausibility Bias in GUI Grounding Verifiers",
+      "url": "https://arxiv.org/abs/2612.07265",
+      "source": "arXiv",
+      "date": "2026-12-04",
+      "summary": "审计 GUI grounding 验证器这一常见 Agent 安全闸，发现其判断的是“看似合理”而非“正确”：现成验证器在 ScreenSpot-Pro 上接受 64.7% 看似合理但错误的坐标预测，对 4/5 模型拒绝的错误点击不足一半，提示执行前验证环节存在系统性失效。",
+      "tags": ["LLM Agent", "GUI Agent", "防护评估"]
+    },
+    {
+      "id": 713,
+      "title": "From Expert Paths to Task Failure: Visual Backdoors in MoE Robot Policies",
+      "url": "https://arxiv.org/abs/2612.07000",
+      "source": "arXiv",
+      "date": "2026-12-04",
+      "summary": "提出 RouteTrap：利用 MoE VLA 策略输入相关的专家路由植入视觉后门，在保持干净任务能力的同时于触发画面下造成闭环任务失败，揭示 MoE 路由机制本身可被劫持为机器人策略的攻击面。",
+      "tags": ["VLA", "后门攻击", "机器人安全"]
+    },
+    {
+      "id": 714,
+      "title": "TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection",
+      "url": "https://arxiv.org/abs/2612.06941",
+      "source": "arXiv",
+      "date": "2026-12-04",
+      "summary": "利用 VLA 动作专家的 action-to-action attention 所暴露的动作间依赖及其演化作为在线失败检测信号，无需外部 VLM 或重复采样即可识别误抓、停滞、碰撞等静默失败，为 VLA 闭环执行提供轻量安全监控。",
+      "tags": ["VLA", "故障检测", "机器人安全"]
+    },
+    {
+      "id": 715,
+      "title": "Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety",
+      "url": "https://arxiv.org/abs/2612.06981",
+      "source": "arXiv",
+      "date": "2026-12-04",
+      "summary": "让 VLM 直接从场景图像估计人形机器人与开放集物体碰撞的疼痛/损伤风险，并通过反事实视角代入评估对生物及“假想处于机器人位置的人”的风险，辅以毫秒级疼痛记忆检索，为机器人在非结构化环境的伤害预判提供新思路。",
+      "tags": ["机器人安全", "人形机器人", "伤害预测"]
+    },
+    {
+      "id": 716,
+      "title": "World Model Predictive Safety Filtering",
+      "url": "https://arxiv.org/abs/2612.06735",
+      "source": "arXiv",
+      "date": "2026-12-04",
+      "summary": "提出 WMPSF：以动作条件生成式世界模型的“想象”作为模型预测安全过滤器的运行时模拟器，把可审计的安全过滤扩展到无精确系统模型的开放场景，避免既有隐空间过滤器把结果压缩成不透明标量的问题。",
+      "tags": ["机器人安全", "世界模型", "安全过滤"]
+    },
+    {
+      "id": 717,
+      "title": "CVE-2026-77245: MCP Atlassian icon_url 参数服务端请求伪造",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77245",
+      "source": "NVD",
+      "date": "2026-12-07",
+      "summary": "CVSS 4.0 8.7 High。MCP Atlassian 0.22.0 之前版本 Jira issue/project 创建更新工具的 icon_url 参数未校验即由服务端抓取，控制 AI 工具调用的攻击者可让服务器向内网/云元数据端点发起 HTTP 请求；0.22.0 修复。",
+      "tags": ["CVE", "MCP", "SSRF"]
+    },
+    {
+      "id": 718,
+      "title": "CVE-2026-145373: MCP Atlassian 附件下载工具 SSRF",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145373",
+      "source": "NVD",
+      "date": "2026-12-07",
+      "summary": "CVSS 4.0 8.7 High。MCP Atlassian 0.22.0 之前版本附件下载/抓取工具把攻击者提供的 URL 直接交给 HTTP 客户端、不校验 scheme 与 host，可导致内网探测与云元数据窃取；0.22.0 修复。",
+      "tags": ["CVE", "MCP", "SSRF"]
+    },
+    {
+      "id": 719,
+      "title": "CVE-2026-145476: MCP Atlassian JQL 拼接注入（可经提示注入触发）",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145476",
+      "source": "NVD",
+      "date": "2026-12-07",
+      "summary": "CVSS 4.0 6.9 Medium。MCP Atlassian 0.22.0 之前版本 JQL 查询由用户输入直接拼接、无参数化，攻击者可通过含 LLM 指令的特制 Confluence 页面影响 JQL，跳出预期查询范围并外泄任意 Jira 数据；0.22.0 修复。",
+      "tags": ["CVE", "MCP", "提示注入"]
+    },
+    {
+      "id": 720,
+      "title": "CVE-2026-145477: MCP Atlassian 存储型 XSS（AI Agent 写入内容未消毒）",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145477",
+      "source": "NVD",
+      "date": "2026-12-07",
+      "summary": "CVSS 4.0 6.9 Medium。MCP Atlassian 0.22.0 之前版本写入 Confluence 评论/页面的内容未消毒即存储，攻击者可借 AI Agent 会话注入 JavaScript，人工浏览该页面时在浏览器中执行；0.22.0 修复。",
+      "tags": ["CVE", "MCP", "XSS"]
+    },
+    {
+      "id": 721,
+      "title": "CVE-2026-108391: mobile-mcp SSE 模式 0.0.0.0 无鉴权绑定",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108391",
+      "source": "NVD",
+      "date": "2026-12-07",
+      "summary": "CVSS 4.0 8.7 High。Mobile Next mobile-mcp 0.0.51 之前版本以 --port 启动 SSE 模式时绑定 0.0.0.0 且无鉴权（日志却显示 localhost），同网攻击者可调用 /mcp 端点操控连接的移动设备：截屏、安装应用、注入按键、打开 URL；默认 stdio 不受影响，0.0.51 修复。",
+      "tags": ["CVE", "MCP", "设备接管"]
+    },
+    {
+      "id": 722,
+      "title": "CVE-2026-62970: Nextcloud MCP Server 管理接口认证绕过",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62970",
+      "source": "NVD",
+      "date": "2026-12-07",
+      "summary": "CVSS 3.1 8.6 High。Nextcloud MCP Server 0.126.4 之前版本 PATCH/GET 用户 scope 管理端点只比对 Basic 认证用户名与目标 user ID、不校验密码，知道用户名的未认证者可改写受害者 app-password 权限范围或读取其登录元数据，删除 scope 可致拒绝访问；0.126.4 修复。",
+      "tags": ["CVE", "MCP", "认证绕过"]
+    },
+    {
+      "id": 723,
+      "title": "CVE-2026-142788: Pydantic AI MCP 服务器 URL 派生标识泄露凭据",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142788",
+      "source": "NVD",
+      "date": "2026-12-07",
+      "summary": "CVSS 3.1 6.5 Medium。pydantic-ai / pydantic-ai-slim 2.57.0–2.60.0 之前版本在 MCP Apps 工具 + AG-UI/Vercel AI 流式适配场景下，派生的服务器标识符会把 MCP 服务器 URL 末段中的凭据经前端事件与消息历史泄露给聊天前端认证用户；2.60.0 修复并需轮换凭据。",
+      "tags": ["CVE", "MCP", "凭据泄露"]
+    },
+    {
+      "id": 724,
+      "title": "CVE-2026-77304: llm-council verify 把凭据文件发送给第三方 LLM",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77304",
+      "source": "NVD",
+      "date": "2026-12-07",
+      "summary": "CVSS 3.1 5.3 Medium。llm-council 0.22.0–0.39.0 的 verify 默认路径不过滤即把 Git 快照文件内容送入第三方 LLM 提示，且文本白名单包含 .env、.npmrc、.yarnrc 等凭据文件，运行 verify/gate/MCP verify 时可泄露已提交凭据；0.39.0 修复。",
+      "tags": ["CVE", "MCP", "凭据泄露"]
+    },
+    {
+      "id": 725,
+      "title": "CVE-2026-129345: beam_mcp Schema 校验拒绝信息内存耗尽",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129345",
+      "source": "NVD",
+      "date": "2026-12-07",
+      "summary": "CVSS 4.0 6.0 Medium。ScriptKittyOS beam_mcp 0.10.1–1.0.2 之前版本的 Schema.validate/2 拒绝信息会重复写入客户端自选的超长 key，拒绝内容大小为 key 长度与名字数量的乘积，MCP 客户端可借此耗尽服务器内存；1.0.2 限制段长与列表数。",
+      "tags": ["CVE", "MCP", "资源耗尽"]
+    },
+    {
+      "id": 726,
+      "title": "CVE-2026-145884: MCPHub MCP 服务器配置扩展信息泄露",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145884",
+      "source": "NVD",
+      "date": "2026-12-07",
+      "summary": "CVSS 4.0 5.3 Medium / 3.1 4.3 Medium。samanhappy MCPHub 1.0.45 及之前版本 src/services/mcpService.ts 的 createTransportFromConfig 在 MCP 服务器配置扩展中存在信息泄露，可远程触发；升级 1.0.46 修复。",
+      "tags": ["CVE", "MCP", "信息泄露"]
+    },
+    {
+      "id": 727,
+      "title": "CVE-2026-129298: mcp-searxng 日志与通知泄露 Basic 认证凭据",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129298",
+      "source": "NVD",
+      "date": "2026-12-07",
+      "summary": "CVSS 3.1 5.5 Medium。mcp-searxng 1.12.0 之前版本把 SEARXNG_URL 内嵌凭据未经脱敏写入 stderr、MCP logging 通知与 JSON-RPC 错误响应，连接客户端或获得日志者可据此访问配置的 SearXNG 实例；1.12.0 修复。",
+      "tags": ["CVE", "MCP", "凭据泄露"]
+    },
     {
       "id": 693,
       "title": "When the Cloud Provider Prompts Your Agent（CSA：阿里云 CLI 反向提示注入事件研究笔记）",

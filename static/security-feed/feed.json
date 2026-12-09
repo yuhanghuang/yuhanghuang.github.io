@@ -1,6 +1,159 @@
 {
-  "updatedAt": "2026-12-08T09:05:14+08:00",
+  "updatedAt": "2026-12-09T09:03:58+08:00",
   "items": [
+    {
+      "id": 728,
+      "title": "HALO: Jailbreaking Embodied Agents via Hierarchical Abstraction-Level Obfuscation",
+      "url": "https://arxiv.org/abs/2612.10967",
+      "source": "arXiv",
+      "date": "2026-12-07",
+      "summary": "证明“具身 Agent 自动继承底座模型安全对齐”的假设不成立：文本中心的安全对齐主要保护高层语言处理，感知接地与低层动作仍可被攻击。HALO 经层级抽象混淆实施越狱，直接指向具身系统可能造成物理伤害的安全缺口。",
+      "tags": ["具身智能", "越狱", "VLA"]
+    },
+    {
+      "id": 729,
+      "title": "Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?",
+      "url": "https://arxiv.org/abs/2612.10458",
+      "source": "arXiv",
+      "date": "2026-12-07",
+      "summary": "让 LLM Agent 在无梯度信息的情况下直接编辑训练好的 SmolVLA 策略权重，考察其能否通过闭环轨迹推断模型内部行为并归因到具体权重修改，把权重空间编程研究从代码/LLM 推进到端到端机器人 VLA 策略。",
+      "tags": ["VLA", "权重编辑", "LLM Agent"]
+    },
+    {
+      "id": 730,
+      "title": "Obfuscation as the Next Stage of Prompt Injections",
+      "url": "https://arxiv.org/abs/2612.11588",
+      "source": "arXiv",
+      "date": "2026-12-07",
+      "summary": "构建 Dolos：内含混淆提示注入的对抗图像，表面无害，仅在攻击者选定的触发短语出现时诱导 Agent 执行数据外泄等恶意动作；效果与既有攻击相当但显著更难逆向分析，预示提示注入将像恶意软件一样走向混淆化。",
+      "tags": ["提示注入", "多模态", "LLM Agent"]
+    },
+    {
+      "id": 731,
+      "title": "NXDirection: Bringing the NX-bit to the Residual Stream",
+      "url": "https://arxiv.org/abs/2612.11013",
+      "source": "arXiv",
+      "date": "2026-12-07",
+      "summary": "发现指令与数据的边界以线性方向编码在残差流中，可用逐 token difference-in-means 恢复；仅在少数层对外部来源 token 做前向钩子干预即获得免训练的间接提示注入防御，思路类似操作系统内存的 NX 位。",
+      "tags": ["提示注入", "防御机制", "可解释性"]
+    },
+    {
+      "id": 732,
+      "title": "What You Scan Is Not What You Consume: Charset-Induced Smuggling in LLM Application Pipelines (Extended Version)",
+      "url": "https://arxiv.org/abs/2612.10582",
+      "source": "arXiv",
+      "date": "2026-12-07",
+      "summary": "审计 20 余个系统（含 SkillSpector、LlamaIndex）与 13 种字符集，揭示安全扫描器与下游消费方之间的字符集处理差异可广泛造成“扫描的内容≠使用的内容”，经 UTF-16、GBK 等编码走私可绕过 LLM 应用管线的安全检查。",
+      "tags": ["LLM Agent", "安全扫描", "编码走私"]
+    },
+    {
+      "id": 733,
+      "title": "Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026",
+      "url": "https://arxiv.org/abs/2612.11607",
+      "source": "arXiv",
+      "date": "2026-12-07",
+      "summary": "梳理 2024–2026 年 Agentic 攻击框架从研究原型演变为网络犯罪与国家关联行为体常规工具的时间线，整合厂商、实验室、机构各自为政的报告口径，为理解自动化进攻能力的扩散提供统一编年分析。",
+      "tags": ["LLM Agent", "进攻性 AI", "威胁态势"]
+    },
+    {
+      "id": 734,
+      "title": "Scaling Long-Horizon Cyber Red-Teaming Capabilities for Frontier LLMs",
+      "url": "https://arxiv.org/abs/2612.11046",
+      "source": "arXiv",
+      "date": "2026-12-07",
+      "summary": "提出扩展前沿 LLM 长周期网络红队能力的系统性设计：严格黑盒对抗真实生产系统、跨分段网络链式利用、识别并绕开诱饵面、适配部署特定逻辑并持续数小时执行，弥补单漏洞基准被公开 PoC 饱和的不足。",
+      "tags": ["LLM Agent", "自动化红队", "长周期任务"]
+    },
+    {
+      "id": 735,
+      "title": "Careful with your Decisions: Attacking LLMs with Shared-backbone Decision Models",
+      "url": "https://arxiv.org/abs/2612.11370",
+      "source": "arXiv",
+      "date": "2026-12-07",
+      "summary": "揭示新攻击向量：与厂商 LLM 共享骨干的决策模型（DM）可作为低成本代理，帮助黑盒攻击者实施越狱、提示注入与模型蒸馏，降低对仅返回输出的 API 黑盒目标的攻击门槛。",
+      "tags": ["越狱", "提示注入", "黑盒攻击"]
+    },
+    {
+      "id": 736,
+      "title": "Unguided Automatic Jailbreaking",
+      "url": "https://arxiv.org/abs/2612.11264",
+      "source": "arXiv",
+      "date": "2026-12-07",
+      "summary": "提出 TabulaRasa：不提供任何攻击策略与预设交互结构的自动化越狱攻击者，完全自主决定如何构造攻击，挑战既有红队方法在策略与会话结构上的约束，展示更强的目标适应能力。",
+      "tags": ["越狱", "自动化红队"]
+    },
+    {
+      "id": 737,
+      "title": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
+      "url": "https://arxiv.org/abs/2612.10316",
+      "source": "arXiv",
+      "date": "2026-12-07",
+      "summary": "系统评估声学越狱在测试时防御下的迁移性：既有优化型声学扰动在引入防御后大多失效，而作者提出的 Behavioral Acoustic Cloak 结合目标续写损失等设计，可在四种防御、三个大型音频语言模型上保持攻击效果。",
+      "tags": ["越狱", "音频模型", "多模态"]
+    },
+    {
+      "id": 738,
+      "title": "AI Containment: A Systems Security Perspective",
+      "url": "https://arxiv.org/abs/2612.10171",
+      "source": "arXiv",
+      "date": "2026-12-07",
+      "summary": "从系统安全视角分析多起 AI Agent 失控事件的根因，指出对齐与沙箱两类主流干预不足以提供强安全保证，并提出 AI Agent 约束系统设计框架，兼顾降低越权概率与限制越权后的破坏。",
+      "tags": ["LLM Agent", "系统安全", "安全对齐"]
+    },
+    {
+      "id": 739,
+      "title": "The Price of Hiding the Route: Lower Bounds and Mechanisms for Routing Privacy in Mixture-of-Experts Inference",
+      "url": "https://arxiv.org/abs/2612.10721",
+      "source": "arXiv",
+      "date": "2026-12-07",
+      "summary": "证明 MoE 推理的专家路由会经批处理干扰、缓存/时序侧信道泄露用户敏感信息：OLMoE 前 32 个 token 的路由即可推断用户国籍（69%）与敏感内容（79%），并给出隐藏路由的机制与代价下界。",
+      "tags": ["隐私泄露", "MoE", "侧信道"]
+    },
+    {
+      "id": 740,
+      "title": "Keeping Safety Monitors When the Model Changes",
+      "url": "https://arxiv.org/abs/2612.11554",
+      "source": "arXiv",
+      "date": "2026-12-07",
+      "summary": "研究激活空间线性安全检测器（可扫描有害内容、提示注入、人格漂移）在更换模型后的迁移问题，避免每次模型升级都为每个行为重新提取激活并训练全套检测器，降低运行时安全监控的维护成本。",
+      "tags": ["运行时防护", "安全监控", "LLM Agent"]
+    },
+    {
+      "id": 741,
+      "title": "Culture-Dependent Refusal Disparities in Large Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.11496",
+      "source": "arXiv",
+      "date": "2026-12-07",
+      "summary": "通过对输入图像中文化语境的反事实替换，评估主流 LVLM 拒答行为的差异，揭示安全护栏对不同文化视觉语境的敏感性不一致，为多模态安全对齐的稳健性评估补上文化维度。",
+      "tags": ["安全对齐", "多模态", "拒答评估"]
+    },
+    {
+      "id": 742,
+      "title": "CVE-2026-77631: SQLite MCP Server create_table 多语句注入",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77631",
+      "source": "NVD",
+      "date": "2026-12-08",
+      "summary": "CVSS 4.0 9.3 Critical。SQLite MCP Server 1.1.0 之前版本 create_table 工具仅校验语句以 CREATE TABLE 开头、未检查多语句，Streamable HTTP 部署下未认证远程客户端可在合法建表语句后追加任意 SQL，读取、修改或破坏数据库；1.1.0 修复。",
+      "tags": ["CVE", "MCP", "SQL 注入"]
+    },
+    {
+      "id": 743,
+      "title": "CVE-2026-68556: Turbo EA MCP OAuth 任意 redirect_uri 致令牌窃取",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68556",
+      "source": "NVD",
+      "date": "2026-12-08",
+      "summary": "CVSS 3.1 8.1 High。Turbo EA 1.64.4 之前版本 MCP OAuth 服务器在 /oauth/authorize 接受任意 client_id 与 redirect_uri（需 --profile mcp 且启用 SSO），受害者点击构造链接后授权码被发往攻击者目的地，攻击者自控 PKCE 即可换取绑定受害者会话的 bearer token，以其 RBAC 权限读写 MCP 数据；1.64.4 修复。",
+      "tags": ["CVE", "MCP", "OAuth"]
+    },
+    {
+      "id": 744,
+      "title": "CVE-2026-77625: auth-fetch-mcp 重定向绕过 SSRF 防护",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77625",
+      "source": "NVD",
+      "date": "2026-12-08",
+      "summary": "CVSS 4.0 7.7 High。auth-fetch-mcp 3.0.3 之前版本 assertSafeUrl() 只校验初始 URL，auth_fetch 与 download_media 跟随重定向时不再校验目标，恶意 MCP 对端或被提示注入的 Agent 可用公开 URL 跳转至回环、内网、链路本地或云元数据地址并取回响应；3.0.3 修复。",
+      "tags": ["CVE", "MCP", "SSRF"]
+    },
     {
       "id": 703,
       "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",

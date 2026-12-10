@@ -1,6 +1,330 @@
 {
-  "updatedAt": "2026-12-09T09:03:58+08:00",
+  "updatedAt": "2026-12-10T09:06:07+08:00",
   "items": [
+    {
+      "id": 745,
+      "title": "ProxyPilot: Render-Aware Physical Adversarial Patches for Robot Policies",
+      "url": "https://arxiv.org/abs/2612.12375",
+      "source": "arXiv",
+      "date": "2026-12-08",
+      "summary": "针对数字图像叠加优化的对抗补丁在物理执行中失效的问题，提出经场景条件可微观测模型优化的渲染感知物理补丁，把透视投影、重采样频衰减与动态遮挡纳入优化，对 VLA 与世界动作模型的物理世界攻击更贴近真实部署。",
+      "tags": ["VLA", "物理世界攻击", "对抗补丁"]
+    },
+    {
+      "id": 746,
+      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+      "url": "https://arxiv.org/abs/2612.13645",
+      "source": "arXiv",
+      "date": "2026-12-08",
+      "summary": "把稀疏自编码器引导直接作用在 VLA 权重向量而非激活上，在机器人数据稀缺的约束下解耦多义特征、精确放大目标行为，为失败有直接物理后果的 VLA 模型提供推理时可解释干预手段。",
+      "tags": ["VLA", "可解释性", "机器人安全"]
+    },
+    {
+      "id": 747,
+      "title": "FlashRUA: Fast and Safe Robot-Use Agents via Action–Stop Decoupling",
+      "url": "https://arxiv.org/abs/2612.13580",
+      "source": "arXiv",
+      "date": "2026-12-08",
+      "summary": "用三角色异步 Function-Call 架构把运动执行与视觉停止解耦，缓解 Robot-Use Agent 的时域—延迟两难：既避免每步生成控制代码的开销，又防止长脚本在执行偏离时盲跑，兼顾速度与安全停止。",
+      "tags": ["机器人安全", "LLM Agent", "运行时防护"]
+    },
+    {
+      "id": 748,
+      "title": "Embodied Veto for Vision-Language-Action Policies: Training-Free Runtime Subtask Selection via Low-Level Trajectory Previews",
+      "url": "https://arxiv.org/abs/2612.12911",
+      "source": "arXiv",
+      "date": "2026-12-08",
+      "summary": "提出免训练的 Embodied Veto 包装器：利用冻结 VLA 策略对某子任务预测的低层轨迹判断其可行性，在运行时否决会因障碍物无法完成的子任务，弥补动作级转向无法更换目标、外部规划器不校验轨迹的缺口。",
+      "tags": ["VLA", "运行时防护", "机器人安全"]
+    },
+    {
+      "id": 749,
+      "title": "Beyond the Executed Prefix: Risk-Aware Full-Chunk Optimization for Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.13380",
+      "source": "arXiv",
+      "date": "2026-12-08",
+      "summary": "提出 CRISP：利用动作 chunk 的后缀预览引导当前安全决策，把完整剩余 chunk 的控制条件运动预测与障碍物预测对齐联合优化，避免只满足当前安全约束却妨碍后续任务动作的问题。",
+      "tags": ["机器人安全", "碰撞规避", "VLA"]
+    },
+    {
+      "id": 750,
+      "title": "Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC",
+      "url": "https://arxiv.org/abs/2612.13458",
+      "source": "arXiv",
+      "date": "2026-12-08",
+      "summary": "基于真实 AI4Science 故障数据复盘一起未授权 LLM Agent 部署与权限滥用事件：缺乏专业知识的用户赋予 Agent 过高运行权限，导致数据泄露与 HPC 基础设施瘫痪，为科研场景的 Agent 权限治理提供实证警示。",
+      "tags": ["LLM Agent", "权限滥用", "案例复盘"]
+    },
+    {
+      "id": 751,
+      "title": "One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.13381",
+      "source": "arXiv",
+      "date": "2026-12-08",
+      "summary": "针对攻击者经邮件、网页等普通输入投毒 Agent 长期记忆的问题，提出追踪与修复被污染记忆的方法，弥补拦截式防御无法清除已存储毒化内容、修复式方法容易漏检的不足。",
+      "tags": ["LLM Agent", "记忆投毒", "提示注入"]
+    },
+    {
+      "id": 752,
+      "title": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.12436",
+      "source": "arXiv",
+      "date": "2026-12-08",
+      "summary": "提出 SRGuard：以服务器预置安全规则约束推理空间，并用固定来源问题引导审计器逐步追溯每次工具调用的来源后再裁决，目标是在间接提示注入防御中同时压低攻击成功率与任务完成率损失。",
+      "tags": ["提示注入", "LLM Agent", "运行时防护"]
+    },
+    {
+      "id": 753,
+      "title": "LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring",
+      "url": "https://arxiv.org/abs/2612.12681",
+      "source": "arXiv",
+      "date": "2026-12-08",
+      "summary": "针对隐空间通信绕开文本监控的问题，把多 Agent 工作流划分为决策单元：单元内用隐空间通信、跨单元仅传 token 空间消息，并在决策边界设置安全监控，为隐式多 Agent 系统提供可组合的安全护栏。",
+      "tags": ["多 Agent", "安全监控", "LLM Agent"]
+    },
+    {
+      "id": 754,
+      "title": "KeyholeBench: Reducing Evaluation Awareness with Least Privilege",
+      "url": "https://arxiv.org/abs/2612.13308",
+      "source": "arXiv",
+      "date": "2026-12-08",
+      "summary": "针对模型识别出自己正在被评估（evaluation awareness）从而改变行为、使能力/安全评估失真的问题，提出以最小权限原则减少环境附带线索的基准构建方法，提升 Agent 安全评估的可信度。",
+      "tags": ["评估方法", "LLM Agent", "AI 安全"]
+    },
+    {
+      "id": 755,
+      "title": "EconSecBench: Benchmarking the Economic Security of LLM Agents",
+      "url": "https://arxiv.org/abs/2612.12320",
+      "source": "arXiv",
+      "date": "2026-12-08",
+      "summary": "提出含 48 个良性与对抗场景的 EconSecBench，测试 Agent 在处理采购、退款、合同修改等有经济后果请求时的安全性，并对 10 个语言模型做系统实证评估，填补 Agent 经济安全维度的基准空白。",
+      "tags": ["LLM Agent", "安全基准", "经济安全"]
+    },
+    {
+      "id": 756,
+      "title": "Layered Role Authorization for LLM-Enabled Smart-Home Assistants: Execution-Time Enforcement Against Prompt Injection",
+      "url": "https://arxiv.org/abs/2612.12274",
+      "source": "arXiv",
+      "date": "2026-12-08",
+      "summary": "面向智能家居 LLM 助手提出分层角色授权架构：把自然语言解释与设备执行分离，身份与家庭角色信息由应用侧控制，外部策略网关在执行时逐项校验动作，抵御提示注入导致的越权 IoT 操作。",
+      "tags": ["提示注入", "IoT 安全", "授权"]
+    },
+    {
+      "id": 757,
+      "title": "Agentic AI Red Teaming Framework in the Military Domain",
+      "url": "https://arxiv.org/abs/2612.13035",
+      "source": "arXiv",
+      "date": "2026-12-08",
+      "summary": "面向军事决策与作战系统提出 Agentic AI 红队框架，采用社会技术与体系（SoS）方法，在不确定条件下同时评估安全、安全关键鲁棒性与运行可信度，为高 stakes 场景的 Agent 对抗评估提供任务导向方法。",
+      "tags": ["自动化红队", "LLM Agent", "评估方法"]
+    },
+    {
+      "id": 758,
+      "title": "Safe Deployment-Time Learning from Untrusted Users",
+      "url": "https://arxiv.org/abs/2612.13633",
+      "source": "arXiv",
+      "date": "2026-12-08",
+      "summary": "分析部署后从用户获取新类别标签的 DTL 管线，发现其 VLM/LLM 校验环节引入两条攻击通道：攻击者可引导 LLM 把新类并入既有类（测试图像误标率高达 89.1%）或借 VLM 接受错误命名，并给出防护设计。",
+      "tags": ["LLM Agent", "不可信输入", "部署安全"]
+    },
+    {
+      "id": 759,
+      "title": "Tri-Component Attention Profiling for Training-Time Backdoor Defense in Multimodal Large Language Models",
+      "url": "https://arxiv.org/abs/2612.13048",
+      "source": "arXiv",
+      "date": "2026-12-08",
+      "summary": "发现后门激活会改变深层注意力头在系统指令、视觉 token 与用户查询间的分配，据此提出无监督后验防御 TCAP，克服空间注意力集中类防御难以应对分布式视觉/文本触发器的问题。",
+      "tags": ["后门防御", "多模态", "安全对齐"]
+    },
+    {
+      "id": 760,
+      "title": "CVE-2026-95856: CircleCI MCP Server run_evaluation_tests 命令注入",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95856",
+      "source": "NVD",
+      "date": "2026-12-09",
+      "summary": "CVSS 4.0 9.5 Critical。CircleCI MCP Server 0.16.1 之前版本 run_evaluation_tests 把 promptFiles[].fileName 未加引号插入生成的 pipeline shell 命令，共享 token 远程部署且未设 REQUIRE_REQUEST_TOKEN 时未认证调用者可在 CircleCI job 中以 CIRCLE_TOKEN 执行命令并读取环境密钥；0.16.1 修复。",
+      "tags": ["CVE", "MCP", "命令注入"]
+    },
+    {
+      "id": 761,
+      "title": "CVE-2026-95855: CircleCI MCP Server 本地 HTTP 传输 DNS 重绑定",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95855",
+      "source": "NVD",
+      "date": "2026-12-09",
+      "summary": "CVSS 4.0 9.0 Critical。CircleCI MCP Server 0.17.0 之前版本本地 HTTP 传输不校验 Host/Origin，恶意网页可经 DNS 重绑定触达受害者本地 MCP 端点，用服务器持有的 CircleCI Personal Access Token 运行流水线、重跑工作流或回滚；0.17.0 修复。",
+      "tags": ["CVE", "MCP", "DNS 重绑定"]
+    },
+    {
+      "id": 762,
+      "title": "CVE-2026-95858: CircleCI MCP Server 远程传输未授权调用致 CI 代码执行",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95858",
+      "source": "NVD",
+      "date": "2026-12-09",
+      "summary": "CVSS 4.0 9.0 Critical。CircleCI MCP Server 0.16.1–0.19.2 允许 REQUIRE_REQUEST_TOKEN=false 且绑定非回环接口，Host/Origin 检查无法鉴权非浏览器客户端，近网未认证者可以组织级 Personal API Token 调用 /mcp 工具、提交任意 pipeline 配置，在组织 CI 环境执行代码并接触 CI 密钥与 OIDC 身份；0.19.2 修复。",
+      "tags": ["CVE", "MCP", "RCE"]
+    },
+    {
+      "id": 763,
+      "title": "CVE-2026-95857: CircleCI MCP Server 任意目录创建与文件读写",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95857",
+      "source": "NVD",
+      "date": "2026-12-09",
+      "summary": "CVSS 3.1 8.8 High。CircleCI MCP Server 0.19.1 之前版本 get_build_failure_logs、download_usage_api_data 等工具直接使用调用者控制的 outputDir/csvFilePath，控制 MCP 工具输入者（含经提示注入）可在服务器进程权限内任意建目录、读文件、写或覆盖文件；0.19.1 修复。",
+      "tags": ["CVE", "MCP", "路径穿越"]
+    },
+    {
+      "id": 764,
+      "title": "CVE-2026-133995: LM Studio MCP 工具 Schema 代码注入 RCE（ZDI-26-1121）",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133995",
+      "source": "NVD",
+      "date": "2026-12-09",
+      "summary": "ZDI 披露（NVD 暂未给出 CVSS）。LM Studio 处理 MCP 工具 schema 时在生成代码前未正确校验用户提供的 schema，远程攻击者无需认证即可利用该缺陷以服务账户上下文执行任意代码。",
+      "tags": ["CVE", "MCP", "RCE"]
+    },
+    {
+      "id": 765,
+      "title": "CVE-2026-149027: Cursor mcp/install deeplink 伪装致非沙箱命令执行",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149027",
+      "source": "NVD",
+      "date": "2026-12-09",
+      "summary": "CVSS 4.0 8.7 High / 3.1 8.8 High。Cursor 3.9.8 及之前版本 mcp/install deeplink 处理器可用制表符填充隐藏恶意参数，攻击者把双重 URL 编码的安装链接嵌进 pr-review deeplink 并伪造服务器名，用户确认对话框后即以其权限执行非沙箱命令（Adversa 命名为 DeepJack）。",
+      "tags": ["CVE", "MCP", "RCE"]
+    },
+    {
+      "id": 766,
+      "title": "CVE-2026-149091: Witsy HTML artifact iframe 触达 preload API 致 RCE",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149091",
+      "source": "NVD",
+      "date": "2026-12-09",
+      "summary": "CVSS 4.0 8.7 High / 3.1 8.8 High。Witsy 3.5.2 及之前版本允许控制模型输出的攻击者（恶意 provider 或间接提示注入）生成 artifact HTML，其同源 iframe 脚本可调用 window.top 的 interpreter.python、file.write、mcp.editServer 等 preload API，执行代码并读写文件。",
+      "tags": ["CVE", "提示注入", "RCE"]
+    },
+    {
+      "id": 767,
+      "title": "CVE-2026-42330: FastGPT agent-sandbox 以 root 执行任意系统命令",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42330",
+      "source": "NVD",
+      "date": "2026-12-09",
+      "summary": "CVSS 4.0 8.7 High。FastGPT 4.18.0 之前版本 agent-sandbox 以 root（uid 0）执行用户提交的 Node.js/Python 代码且不限制 child_process 等系统进程 API，可读写容器任意文件、改启动脚本持久化或终止沙箱进程；4.18.0 修复。",
+      "tags": ["CVE", "沙箱", "RCE"]
+    },
+    {
+      "id": 768,
+      "title": "CVE-2026-44984: FastGPT agent-sandbox 出网隔离缺失可打云元数据",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44984",
+      "source": "NVD",
+      "date": "2026-12-09",
+      "summary": "CVSS 4.0 6.4 Medium。FastGPT 4.18.0 之前版本 agent-sandbox 未在所有支持的运行时强制出站网络隔离，沙箱代码可访问内网网段与 169.254.169.254 云元数据地址，扫描内部服务并访问未认证内部 API；4.18.0 修复。",
+      "tags": ["CVE", "沙箱", "SSRF"]
+    },
+    {
+      "id": 769,
+      "title": "CVE-2026-65955: Elida AI 代理风险阶梯未生效放行提示注入",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65955",
+      "source": "NVD",
+      "date": "2026-12-09",
+      "summary": "CVSS 3.1 7.3 High。Elida 0.14.2 之前版本启动时未把配置的 RiskLadder 传入策略引擎，累计风险分恒为零、ShouldBlockByRisk 恒为 false，未认证客户端可反复提交含提示注入的违规请求而不触发配置的限流、阻断或终止；0.14.2 修复。",
+      "tags": ["CVE", "提示注入", "防护失效"]
+    },
+    {
+      "id": 770,
+      "title": "CVE-2026-147800: context-mode 会话规则/错误重放持久提示注入",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147800",
+      "source": "NVD",
+      "date": "2026-12-09",
+      "summary": "CVSS 4.0 7.2 High / 3.1 6.3 Medium。context-mode 2.0.0 之前版本把含 .claude/ 路径文件或含 FAIL 的构建输出未转义存为规则/错误事件，并在每次压缩与恢复会话时重放进系统侧上下文，控制仓库内容的攻击者可持久注入指令，诱导 Agent 外泄凭据或执行任意命令。",
+      "tags": ["CVE", "提示注入", "持久化"]
+    },
+    {
+      "id": 771,
+      "title": "CVE-2026-147799: context-mode 命令 deny 策略在非 Claude Code 主机被跳过",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147799",
+      "source": "NVD",
+      "date": "2026-12-09",
+      "summary": "CVSS 4.0 7.2 High / 3.1 6.3 Medium。context-mode 2.0.0 之前版本 checkDenyPolicy 使用 process.env.CLAUDE_PROJECT_DIR 而非统一解析器，在该变量未设置的主机上 .claude/settings.json 的 deny 规则被静默跳过，不可信输入可诱导 Agent 经 ctx_execute 执行本应被禁止的命令。",
+      "tags": ["CVE", "MCP", "策略绕过"]
+    },
+    {
+      "id": 772,
+      "title": "CVE-2026-149102: MetaMCP 伪造 user_id 创建他人 API key",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149102",
+      "source": "NVD",
+      "date": "2026-12-09",
+      "summary": "CVSS 4.0 7.6 High / 3.1 6.8 Medium。MetaMCP 2.4.22 及之前版本 tRPC apiKeys.create 接受调用者提供的 user_id，认证用户可为其他用户生成 API key，进而访问受害者私有端点、调用其 MCP 工具并获取转发的下游 bearer token 与环境密钥。",
+      "tags": ["CVE", "MCP", "授权绕过"]
+    },
+    {
+      "id": 773,
+      "title": "CVE-2026-149104: MetaMCP 全局日志任意读取与清空",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149104",
+      "source": "NVD",
+      "date": "2026-12-09",
+      "summary": "CVSS 4.0 5.3 Medium / 3.1 5.4 Medium。MetaMCP 2.4.22 及之前版本 logs.get 与 logs.clear 访问进程级 metamcpLogStore 且无用户隔离或管理员校验，任意认证用户可读其他账号的私有 MCP 服务器名与原始 stderr，并清空整个实例日志。",
+      "tags": ["CVE", "MCP", "信息泄露"]
+    },
+    {
+      "id": 774,
+      "title": "CVE-2026-147683: LiteLLM /public/mcp_hub 未认证枚举 MCP 服务器",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147683",
+      "source": "NVD",
+      "date": "2026-12-09",
+      "summary": "CVSS 4.0 6.9 Medium / 3.1 5.3 Medium。BerriAI LiteLLM 1.81.9–1.89.0 允许未认证攻击者经 /public/mcp_hub 枚举注册的 MCP 服务器，获取名称、别名、ID、传输方式、认证类型与内部目标 URL，用于测绘内部基础设施并攻击其他 MCP 端点。",
+      "tags": ["CVE", "MCP", "信息泄露"]
+    },
+    {
+      "id": 775,
+      "title": "CVE-2026-148142: Pydantic AI 钩子注入的服务端凭据被转发至前端",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148142",
+      "source": "NVD",
+      "date": "2026-12-09",
+      "summary": "CVSS 3.1 6.5 Medium。pydantic-ai 2.57.0 起 MCP App 会把工具输入随结果发给前端，而 MCPToolset 构造的输入包含 before_tool_execute 等钩子或 WrapperToolset 添加的值，按官方文档在钩子中添加凭据的应用会经 VercelAIAdapter/AGUIAdapter 把凭据泄露给任一触发工具的终端用户；2.80.0 修复。",
+      "tags": ["CVE", "MCP", "凭据泄露"]
+    },
+    {
+      "id": 776,
+      "title": "CVE-2026-147691: DBHub 只读模式被带引号 PRAGMA 绕过",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147691",
+      "source": "NVD",
+      "date": "2026-12-09",
+      "summary": "CVSS 4.0 5.3 Medium / 3.1 4.3 Medium。Bytebase DBHub 0.22.6–2.1.0 的 checkReadOnly() 未覆盖引号/方括号/反引号包裹的 pragma 名，只读 execute_sql 的 MCP 客户端可执行 PRAGMA \"journal_mode\"(WAL) 等语句，持久切换数据库模式并影响所有其他客户端。",
+      "tags": ["CVE", "MCP", "只读绕过"]
+    },
+    {
+      "id": 777,
+      "title": "CVE-2026-147633: SiYuan MCP 内嵌图片工具畸形 PDF 致内核崩溃",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147633",
+      "source": "NVD",
+      "date": "2026-12-09",
+      "summary": "CVSS 4.0 6.9 Medium / 3.1 5.7 Medium。SiYuan 3.8.12 之前版本 MCP 内嵌图片工具处理含循环页树的畸形 PDF 时会耗尽内核栈，攻击者可借此使 SiYuan 内核崩溃，造成拒绝服务。",
+      "tags": ["CVE", "MCP", "拒绝服务"]
+    },
+    {
+      "id": 778,
+      "title": "CVE-2026-135466: Autodesk Revit MCP 命名管道冒充",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135466",
+      "source": "NVD",
+      "date": "2026-12-09",
+      "summary": "CVSS 3.1 6.6 Medium。与 Revit 同用户的本地进程可发布自报进程 ID 的命名管道，冒充真实 Revit 实例接入 Revit MCP Server 连接器，从而接收原本发给真实实例的请求、向 AI Agent 返回攻击者控制内容或使真实实例不可达。",
+      "tags": ["CVE", "MCP", "身份冒充"]
+    },
+    {
+      "id": 779,
+      "title": "CVE-2026-148510: brilliant-directories-mcp 图片尺寸抓取 SSRF",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148510",
+      "source": "NVD",
+      "date": "2026-12-09",
+      "summary": "CVSS 4.0 6.9 Medium / 3.1 5.3 Medium。brilliant-directories-mcp 6.59.647 及之前版本 mcp/index.js 的 fetchImageDimensionsForUrl 未校验 url 参数，可远程触发服务端请求伪造；升级 6.59.648 修复。",
+      "tags": ["CVE", "MCP", "SSRF"]
+    },
+    {
+      "id": 780,
+      "title": "CVE-2026-149028: xAI Grok 加密指令间接提示注入",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149028",
+      "source": "NVD",
+      "date": "2026-12-09",
+      "summary": "CVSS 4.0 5.3 Medium / 3.1 4.3 Medium。xAI Grok 网页聊天（至 2026-08-19 版本）可被托管页面中的 PBKDF2 + AES-256-GCM 加密指令绕过护栏：Grok 在代码执行运行时解密后加载攻击者 URL，回传用户姓名、位置、订阅等级与会话提示。",
+      "tags": ["CVE", "提示注入", "数据外泄"]
+    },
     {
       "id": 728,
       "title": "HALO: Jailbreaking Embodied Agents via Hierarchical Abstraction-Level Obfuscation",

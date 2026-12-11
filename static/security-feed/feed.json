@@ -1,6 +1,222 @@
 {
-  "updatedAt": "2026-12-10T09:06:07+08:00",
+  "updatedAt": "2026-12-11T09:04:27+08:00",
   "items": [
+    {
+      "id": 781,
+      "title": "The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS)",
+      "url": "https://arxiv.org/abs/2612.14107",
+      "source": "arXiv",
+      "date": "2026-12-09",
+      "summary": "把操作系统“程序之外的引用监控器”思想引入 LLM Agent：AaOS 在内核层管控 Agent 的文件、shell 与网络行为，克服 Agent 内部文本/工具级防御可被 Agent 自身影响、shell 可绕过且效果离机后无法召回的问题。",
+      "tags": ["LLM Agent", "系统安全", "引用监控"]
+    },
+    {
+      "id": 782,
+      "title": "Agentic AI Systems as Digital Insiders: The MA-STITM Framework for Multi-Agent Insider Threat Detection and Control",
+      "url": "https://arxiv.org/abs/2612.14289",
+      "source": "arXiv",
+      "date": "2026-12-09",
+      "summary": "把 CERT 内部威胁五类映射到持有合法凭据、在信任边界内自主行动的 Agentic AI，新增第六类“级联放大器”，并提出六个 Agent 覆盖控制层，为企业把 Agent 当作数字内部人来治理提供框架。",
+      "tags": ["LLM Agent", "内部威胁", "多 Agent"]
+    },
+    {
+      "id": 783,
+      "title": "Authorizing Agent Tool Calls on Clean Model State",
+      "url": "https://arxiv.org/abs/2612.15274",
+      "source": "arXiv",
+      "date": "2026-12-09",
+      "summary": "针对间接提示注入把工具调用转向攻击者的问题，提出在“干净模型状态”上授权工具调用的思路，避免框架内防御把 Agent 框架本身纳入可信计算基、并在“一律拦截/逐次询问/模型自审”之间做艰难取舍。",
+      "tags": ["提示注入", "LLM Agent", "授权"]
+    },
+    {
+      "id": 784,
+      "title": "Safety Gates for Vision Language Agents That Act on Screenshots",
+      "url": "https://arxiv.org/abs/2612.14401",
+      "source": "arXiv",
+      "date": "2026-12-09",
+      "summary": "为截图驱动的视觉 Agent 设计两级视觉安全闸：快速图文编码器检查局部裁剪直接处理明确点击，仅把可疑点击交给单次视觉验证器，并用 Learn then Test 校准在执行错误率上给出界限，兼顾拦截错误点击与推理开销。",
+      "tags": ["GUI Agent", "运行时防护", "LLM Agent"]
+    },
+    {
+      "id": 785,
+      "title": "Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents",
+      "url": "https://arxiv.org/abs/2612.15113",
+      "source": "arXiv",
+      "date": "2026-12-09",
+      "summary": "揭示多用户 LLM Agent 的“拒绝—泄露悖论”：即使显式拒绝未授权请求、甚至在生成时给出正确授权决策，Agent 仍可能在长多轮交互中泄露受保护信息；作者通过反事实历史干预研究该缺口并提出溯源引导的取值控制。",
+      "tags": ["LLM Agent", "数据泄露", "访问控制"]
+    },
+    {
+      "id": 786,
+      "title": "What You Type Is What Leaks: Privacy in Federated Training of GUI Agents",
+      "url": "https://arxiv.org/abs/2612.15112",
+      "source": "arXiv",
+      "date": "2026-12-09",
+      "summary": "对三平台、9–99 客户端、两种视觉语言骨干与 83 名真实用户日志的联邦 GUI Agent 训练做测量：模型记忆的是用户“敲过什么”而非“看到什么”，键入的秘密在其属主模型候选中 54/54 次排第一，说明联邦学习并不天然保护键入隐私。",
+      "tags": ["GUI Agent", "隐私泄露", "联邦学习"]
+    },
+    {
+      "id": 787,
+      "title": "DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/abs/2612.15364",
+      "source": "arXiv",
+      "date": "2026-12-09",
+      "summary": "提出 DP-RAG 可复现框架，维护平行干净/投毒向量库以系统评估 RAG 文档供应链投毒，避免既有研究只测孤立攻击技术、指标僵化或假设攻击者拥有模型权重/管线代码等不现实权限。",
+      "tags": ["RAG", "数据投毒", "供应链安全"]
+    },
+    {
+      "id": 788,
+      "title": "Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents",
+      "url": "https://arxiv.org/abs/2612.15167",
+      "source": "arXiv",
+      "date": "2026-12-09",
+      "summary": "论证静态基准不足以评估处理 PHI 的医疗 Agent：真实部署面临检索、身份歧义、工作流滥用、授权绕过、间接提示注入等动态对抗面，需要动态、对抗性的安全评估方法。",
+      "tags": ["LLM Agent", "评估方法", "提示注入"]
+    },
+    {
+      "id": 789,
+      "title": "Knowledge Access Control for Large Language Models: Foundations, Frameworks, and Techniques",
+      "url": "https://arxiv.org/abs/2612.15133",
+      "source": "arXiv",
+      "date": "2026-12-09",
+      "summary": "提出知识访问控制（KAC）分析框架，覆盖授权、认证、执行与审计，并把参数/表示控制、提示等现有方法归为六类，系统化处理 LLM 内隐知识与推理时外部资源的权限边界问题。",
+      "tags": ["访问控制", "LLM 安全", "数据泄露"]
+    },
+    {
+      "id": 790,
+      "title": "Chimera: Jailbreaking Text-to-Image Models via Multilingual Syllable Mixing",
+      "url": "https://arxiv.org/abs/2612.14330",
+      "source": "arXiv",
+      "date": "2026-12-09",
+      "summary": "针对具备推理能力安全过滤器的文生图模型，提出多语音节混合越狱 Chimera，兼顾替换式攻击易被发现与多语攻击丢失有害上下文的问题，提升对新一代 T2I 安全过滤器的绕过能力。",
+      "tags": ["越狱", "文生图", "多语言"]
+    },
+    {
+      "id": 791,
+      "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
+      "url": "https://arxiv.org/abs/2612.15395",
+      "source": "arXiv",
+      "date": "2026-12-09",
+      "summary": "证明编码 Agent 无需梯度训练即可在约 1B 微调模型中“隐藏”事实（使其对 100 条事实中的 10 条停止作答），而另一个仅拿到权重与有限前向预算的 Agent 通常能恢复这些事实，揭示权重编辑能力被用于隐蔽植入与取证的双向风险。",
+      "tags": ["权重编辑", "代码 Agent", "AI 安全"]
+    },
+    {
+      "id": 792,
+      "title": "SafeGuide: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment",
+      "url": "https://arxiv.org/abs/2612.15066",
+      "source": "arXiv",
+      "date": "2026-12-09",
+      "summary": "针对安全对齐训练数据覆盖面窄、依赖拒答/回避式低质量回复、单语为主的短板，提出大规模双语 SafeGuide 数据集，把“拒绝”转向“正面引导”，为安全对齐训练提供数据基础。",
+      "tags": ["安全对齐", "数据集", "双语"]
+    },
+    {
+      "id": 793,
+      "title": "Large Language Models Can Edit Robot Policies in Weight Space",
+      "url": "https://arxiv.org/abs/2612.14417",
+      "source": "arXiv",
+      "date": "2026-12-09",
+      "summary": "提出 EDIT 框架：LLM 在双系统机器人基础模型架构上直接修改已部署运动控制策略的权重、无需重训练，把 LLM 权重编辑能力首次系统引入需要持续物理交互的机器人控制领域。",
+      "tags": ["权重编辑", "机器人安全", "LLM Agent"]
+    },
+    {
+      "id": 794,
+      "title": "PRESAGE: Predictive RErouting for Safe Action GEneration",
+      "url": "https://arxiv.org/abs/2612.14886",
+      "source": "arXiv",
+      "date": "2026-12-09",
+      "summary": "提出免训练安全层 PRESAGE：用单一控制屏障函数规范保护冻结生成式策略下的整个机械臂，在生成时软引导、执行时以 MPC 过滤器处理，解决扩散规划器与 VLA 无法规避未见或移动障碍物的问题。",
+      "tags": ["机器人安全", "控制屏障函数", "VLA"]
+    },
+    {
+      "id": 795,
+      "title": "FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.14847",
+      "source": "arXiv",
+      "date": "2026-12-09",
+      "summary": "提出从“做了什么”而非仅“说了什么”评估 VLA 的人群公平性：机器人特定适配模块与动作生成会改变 VLM 骨干的公平性表现，文本评估不足以刻画 VLA 的真实世界对齐。",
+      "tags": ["VLA", "公平性", "安全对齐"]
+    },
+    {
+      "id": 796,
+      "title": "CVE-2026-149833: gptme shell 自动审批被 ${var@P} 参数变换绕过",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149833",
+      "source": "NVD",
+      "date": "2026-12-10",
+      "summary": "CVSS 4.0 7.7 High / 3.1 7.5 High。gptme 0.39.0 之前版本 shell 工具自动审批的禁用输入检查不完整，攻击者可经提示注入让 Agent 生成含 bash ${var@P} 参数变换的命令绕过确认，以 gptme 用户执行任意命令。",
+      "tags": ["CVE", "提示注入", "命令注入"]
+    },
+    {
+      "id": 797,
+      "title": "CVE-2026-67532: FrontMCP JWT issuer/audience 校验绕过",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67532",
+      "source": "NVD",
+      "date": "2026-12-10",
+      "summary": "CVSS 3.1 8.1 High。FrontMCP 1.5.4 之前版本 verifyTransparentToken() 把未验证的 JWT iss 追加进允许签发方列表，transparent 模式又不校验 aud，持同一 IdP 密钥签发的其他服务令牌者可重放认证到目标 MCP/HTTP 路由并访问资源；1.5.4 修复。",
+      "tags": ["CVE", "MCP", "认证绕过"]
+    },
+    {
+      "id": 798,
+      "title": "CVE-2026-87007: fastCRW 浏览器渲染路径重定向 SSRF",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87007",
+      "source": "NVD",
+      "date": "2026-12-10",
+      "summary": "CVSS 3.1 7.5 High。fastCRW 0.30.0 之前版本仅对初始 URL 做 url_safety 校验，renderJs:true 进入 Chrome/LightPanda CDP 渲染后，浏览器跟随重定向、脚本导航与页内请求不再检查目的地，可经 scrape/crawl/map 等 MCP 接口读取内网、回环或链路本地服务响应；0.30.0 修复。",
+      "tags": ["CVE", "MCP", "SSRF"]
+    },
+    {
+      "id": 799,
+      "title": "CVE-2026-87001: OpenLore 恶意仓库诱导 LLM 生成内容越目录写文件",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87001",
+      "source": "NVD",
+      "date": "2026-12-10",
+      "summary": "CVSS 3.1 4.7 Medium。OpenLore 2.1.8 之前版本 openlore generate 把攻击者影响的 ExtractedService.domain 未经目录约束传入 OpenSpecWriter，对恶意仓库运行 LLM 生成命令时可被诱导在项目目录之外写入部分攻击者控制的 Markdown；2.1.8 修复。",
+      "tags": ["CVE", "LLM Agent", "路径穿越"]
+    },
+    {
+      "id": 800,
+      "title": "CVE-2026-85991: deja-vu 配置备份权限过宽与会话恢复命令注入",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85991",
+      "source": "NVD",
+      "date": "2026-12-10",
+      "summary": "CVSS 4.0 6.7 Medium。deja-vu 0.13.0 之前版本以 0644 权限写入含 MCP 环境块密钥的 Agent 配置备份（多用户系统可读），且 resume 流程不校验转录控制的会话标识，可经空白或 shell 元字符添加 harness 参数或篡改展示给用户的命令；0.13.0 修复。",
+      "tags": ["CVE", "代码 Agent", "命令注入"]
+    },
+    {
+      "id": 801,
+      "title": "CVE-2026-147818: Open-Generative-AI 桌面端恶意 MCP 服务器 DOM XSS 致文件外泄",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147818",
+      "source": "NVD",
+      "date": "2026-12-10",
+      "summary": "CVSS 4.0 6.0 Medium / 3.1 5.9 Medium。Open-Generative-AI 桌面端（Electron）2.1.0 之前版本把 Wan2GP MCP 服务器返回的进度字符串未转义插入 innerHTML 且无 CSP，恶意/被劫持 MCP 服务器可执行脚本，经 preload 桥接以任意绝对路径读取并外泄 SSH 密钥等本地文件。",
+      "tags": ["CVE", "MCP", "数据外泄"]
+    },
+    {
+      "id": 802,
+      "title": "CVE-2026-149482: ServiceStack.AI.Chat 缓存路径穿越泄露凭据与 MCP 配置",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149482",
+      "source": "NVD",
+      "date": "2026-12-10",
+      "summary": "CVSS 4.0 7.1 High / 3.1 6.5 Medium。ServiceStack.AI.Chat 10.1.0–10.6.0 的 ChatAppData.GetCachePath 存在路径穿越，认证用户可经 /~cache/ 的编码 ..%2f 尾部或 ../ 引用读取其他用户文件，包括 provider 凭据与 MCP 客户端配置。",
+      "tags": ["CVE", "路径穿越", "凭据泄露"]
+    },
+    {
+      "id": 803,
+      "title": "CVE-2026-149279: Quarkus MCP 资源模板正则回溯拒绝服务",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149279",
+      "source": "NVD",
+      "date": "2026-12-10",
+      "summary": "CVSS 3.1 5.3 Medium。Quarkus MCP server 把资源模板变量编译为非锚定捕获组，变量以非 / 字面量分隔时不匹配的长 URI 会迫使正则引擎穷举所有切分，单个 resources/read 即可长时间占用事件循环线程，重复请求可致未认证拒绝服务。",
+      "tags": ["CVE", "MCP", "拒绝服务"]
+    },
+    {
+      "id": 804,
+      "title": "CVE-2026-141125: Apache Airflow Hugging Face provider 数据集媒体列外泄 worker 文件",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141125",
+      "source": "NVD",
+      "date": "2026-12-10",
+      "summary": "NVD 暂未给出 CVSS。apache-airflow-providers-huggingface 的 StreamDatasetOperator 复制数据集时，源数据集提交者可在 Image/Audio 等媒体列填入本地文件名或 URL，Airflow worker 读取后发布到目标仓库，可泄露服务账号 token 或凭据文件；0.1.1 起默认不再嵌入此类外部文件。",
+      "tags": ["CVE", "Hugging Face", "数据外泄"]
+    },
     {
       "id": 745,
       "title": "ProxyPilot: Render-Aware Physical Adversarial Patches for Robot Policies",

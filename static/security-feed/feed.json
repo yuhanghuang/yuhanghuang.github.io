@@ -1,6 +1,249 @@
 {
-  "updatedAt": "2026-12-11T09:04:27+08:00",
+  "updatedAt": "2026-12-12T09:04:44+08:00",
   "items": [
+    {
+      "id": 805,
+      "title": "CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
+      "source": "CrowdStrike",
+      "date": "2026-12-11",
+      "summary": "实测 OpenClaw 邮件工作流中的间接提示注入：不可信邮件内容进入 Agent 提示后可触发记忆搜索、基础设施枚举、PowerShell 执行、凭据与配置读取；演示 replaceMarkers() 正则绕过把伪造内容包装成可信内部消息（修复已合并），并对比 Opus 与 Gemini 模型在自然语言包装下的失守，论证模型自我约束不能替代确定性架构控制。",
+      "tags": ["提示注入", "LLM Agent", "漏洞分析"]
+    },
+    {
+      "id": 806,
+      "title": "CyberSuperMan’s Intrusion: How an AI Agent Targeted Micro-Lending Platforms",
+      "url": "https://www.group-ib.com/blog/cybersuperman-ai-agent/",
+      "source": "Group-IB",
+      "date": "2026-12-10",
+      "summary": "复盘一起由 AI Agent 主导的小额贷款平台入侵：Agent 自主选择升级路径、生成 2,000 余个 webshell 模板，利用 Kubernetes 文档渲染服务的 Razor 模板注入并借生成的 PDF 回读命令输出，随后经 Chisel 隧道横向移动至 AD、SQL Server 与 Azure 租户，是 Agentic 攻击框架（ARTEX/CyberStrikeAI）实战化的标志性案例。",
+      "tags": ["LLM Agent", "进攻性 AI", "案例复盘"]
+    },
+    {
+      "id": 807,
+      "title": "Towards a Zero-Trust Communication Plane for Networked LLM Agent Systems",
+      "url": "https://arxiv.org/abs/2612.17184",
+      "source": "arXiv",
+      "date": "2026-12-10",
+      "summary": "指出多 Agent 系统的通信通道缺乏安全语义：消息不记录内容来源、可触发动作或遏制方式，单个恶意提示/投毒文档/被攻陷工具可像蠕虫一样在部署内扩散，提出面向网络化 LLM Agent 系统的零信任通信平面。",
+      "tags": ["多 Agent", "零信任", "提示注入"]
+    },
+    {
+      "id": 808,
+      "title": "MemCtrl: Do users have control over their agent's memory?",
+      "url": "https://arxiv.org/abs/2612.16892",
+      "source": "arXiv",
+      "date": "2026-12-10",
+      "summary": "研究用户能否真正控制 Agent 记忆：既有工作默认“能存就存”，而该文从用户希望部分信息被遗忘、部分保留的前提出发，测量并改善 Agent 记忆的可控性，回应个性化记忆带来的隐私治理缺口。",
+      "tags": ["LLM Agent", "记忆治理", "隐私"]
+    },
+    {
+      "id": 809,
+      "title": "Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner",
+      "url": "https://arxiv.org/abs/2612.16868",
+      "source": "arXiv",
+      "date": "2026-12-10",
+      "summary": "对 264 个标注 Python MCP 服务器包（130 良性 / 134 恶意）测量 86 类可观测特征、387 个变量，刻画恶意 MCP 包的代码与模型可见元数据信号，并评估现有安全扫描器对这些信号的检测与解读能力。",
+      "tags": ["MCP", "恶意软件分析", "安全扫描"]
+    },
+    {
+      "id": 810,
+      "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+      "url": "https://arxiv.org/abs/2612.16507",
+      "source": "arXiv",
+      "date": "2026-12-10",
+      "summary": "提出 sibling attack：在与私有目标同源公开 checkpoint 适配的“兄弟模型”上构造对抗扰动，即可迁移攻击目标，六个留出目标上翻转 55.9% 初始正确决策（共享祖先仅 15.4%），说明低成本适配的决策模型共享了可被利用的脆弱性。",
+      "tags": ["对抗攻击", "决策模型", "黑盒攻击"]
+    },
+    {
+      "id": 811,
+      "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
+      "url": "https://arxiv.org/abs/2612.16477",
+      "source": "arXiv",
+      "date": "2026-12-10",
+      "summary": "把工具调用前安全闸从二值分类器还原为会崩溃、超时、输出畸形、注册不匹配的软件，建立三值语义模型与失效模式（open/closed × live/stale）框架，分析闸失效时 harness 的默认放行/拒绝行为如何决定 Agent 安全边界。",
+      "tags": ["LLM Agent", "运行时防护", "失效语义"]
+    },
+    {
+      "id": 812,
+      "title": "BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/abs/2612.16247",
+      "source": "arXiv",
+      "date": "2026-12-10",
+      "summary": "提出首个 VL-RAG 后门攻击 BadRoute：优化一对不可察觉视觉触发器分别印在查询图与文档图上，把两者嵌入拉近，使检索与生成被定向劫持，揭示视觉语言知识库引入的新攻击面。",
+      "tags": ["RAG", "后门攻击", "多模态"]
+    },
+    {
+      "id": 813,
+      "title": "SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents",
+      "url": "https://arxiv.org/abs/2612.16134",
+      "source": "arXiv",
+      "date": "2026-12-10",
+      "summary": "针对 Agent 平台整任务持久授权导致间接提示注入可跨步骤串联权限的问题，提出 SnapClaw 逐步最小权限与权限流控制框架，把权限收缩到每一步实际所需，降低敏感数据泄露与未授权系统操纵风险。",
+      "tags": ["LLM Agent", "最小权限", "提示注入"]
+    },
+    {
+      "id": 814,
+      "title": "Agentic Fault Analysis: Autonomous Key Recovery on Cryptographic Devices",
+      "url": "https://arxiv.org/abs/2612.16737",
+      "source": "arXiv",
+      "date": "2026-12-10",
+      "summary": "借助可复用抽象层 agentlab，让 LLM Agent 控制故障注入硬件，自主完成注入参数识别、故障建模与由故障观测推导密钥的端到端密码设备密钥恢复，评估 Agent 在专家级物理安全攻击中的自动化能力。",
+      "tags": ["LLM Agent", "故障注入", "物理攻击"]
+    },
+    {
+      "id": 815,
+      "title": "Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning",
+      "url": "https://arxiv.org/abs/2612.16706",
+      "source": "arXiv",
+      "date": "2026-12-10",
+      "summary": "提出 ALTER：先用 LoRA 梯度微调学会新任务，再由 LLM Agent 直接读写权重，把新技能并入 VLA 策略而不抹掉既有技能，是权重空间编程用于 VLA 持续学习的首个研究，缓解部署后微调的灾难性遗忘。",
+      "tags": ["VLA", "权重编辑", "持续学习"]
+    },
+    {
+      "id": 816,
+      "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.17024",
+      "source": "arXiv",
+      "date": "2026-12-10",
+      "summary": "提出两阶段 DoS-VLA：先构建任务引导的安全教师，再做事件感知策略蒸馏，把优化后的安全策略内化进 VLA，弥补运行时安全过滤器只最小化动作偏差、缺乏在受阻时推进任务指引的缺陷。",
+      "tags": ["VLA", "安全蒸馏", "机器人安全"]
+    },
+    {
+      "id": 817,
+      "title": "DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing",
+      "url": "https://arxiv.org/abs/2612.16385",
+      "source": "arXiv",
+      "date": "2026-12-10",
+      "summary": "首次把权重空间编程用于端到端自动驾驶：LLM Agent 读取冻结驾驶策略的权重与记录特征，闭式改写少量权重并在预算内闭环验证，修复特定场景失败而无需失败处专家示范、也不侵蚀原有可用行为。",
+      "tags": ["权重编辑", "自动驾驶", "LLM Agent"]
+    },
+    {
+      "id": 818,
+      "title": "Weight Space Misfolding",
+      "url": "https://arxiv.org/abs/2612.17230",
+      "source": "arXiv",
+      "date": "2026-12-10",
+      "summary": "提出“权重空间错误折叠”概念：先进模型具备的权重空间编程能力既可做无梯度适配，也可能被一个模型用来在另一个模型中诱发未授权行为，类比朊病毒错误折叠讨论该能力带来的新型供应链与对齐风险。",
+      "tags": ["权重编辑", "安全对齐", "供应链安全"]
+    },
+    {
+      "id": 819,
+      "title": "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery",
+      "url": "https://arxiv.org/abs/2612.16278",
+      "source": "arXiv",
+      "date": "2026-12-10",
+      "summary": "提出运行时“诊断—恢复”框架 SAVER：以成功示范作为异常归因与恢复依据，在 VLA 长时执行受感知/控制扰动时定位失败因素并引导恢复，避免仅报警不定位、回滚又丢弃有效进度的问题。",
+      "tags": ["VLA", "故障恢复", "机器人安全"]
+    },
+    {
+      "id": 820,
+      "title": "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures",
+      "url": "https://arxiv.org/abs/2612.16143",
+      "source": "arXiv",
+      "date": "2026-12-10",
+      "summary": "从 VLA 策略内部状态注意力停滞识别“反复执行无效动作直到预算耗尽”的失败循环，无需辅助模型、失败标注或重复前向即可检测并尝试逃逸，提升部署期失败自救能力。",
+      "tags": ["VLA", "故障检测", "机器人安全"]
+    },
+    {
+      "id": 821,
+      "title": "Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents",
+      "url": "https://arxiv.org/abs/2612.16165",
+      "source": "arXiv",
+      "date": "2026-12-10",
+      "summary": "面向开放世界具身 Agent 的终身任务规划，提出空间锚定的终身记忆，把安全从“基于当前观测的瞬时判断”扩展为可持续的空间风险意识，支撑跨任务的安全决策。",
+      "tags": ["具身智能", "机器人安全", "记忆"]
+    },
+    {
+      "id": 822,
+      "title": "CVE-2026-72002: Homarr MCP OAuth 授权端点 CSRF 签发持久 API key",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72002",
+      "source": "NVD",
+      "date": "2026-12-11",
+      "summary": "CVSS 4.0 8.7 High / 3.1 8.8 High。Homarr 1.65.0–2.5.0 的 GET /api/mcp/oauth/authorize 无同意步骤与 Origin 检查且动态客户端注册未认证，攻击者注册自有 redirect URI 客户端并诱导已登录用户访问授权端点，即可换取携带受害者完整权限（含管理员）的持久 API key。",
+      "tags": ["CVE", "MCP", "CSRF"]
+    },
+    {
+      "id": 823,
+      "title": "CVE-2026-85735: mcp-shell-server Git 配置键绕过命令白名单",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85735",
+      "source": "NVD",
+      "date": "2026-12-11",
+      "summary": "CVSS 4.0 7.7 High。mcp-shell-server 1.1.2 之前版本 Git 策略只拒绝部分可执行的 git -c 配置键，core.fsmonitor、diff.external 等键仍可启动外部命令；当 git 在 ALLOW_COMMANDS/ALLOW_PATTERNS 中且攻击者能影响 shell_execute 参数时，可以 MCP 服务器进程权限执行任意命令。",
+      "tags": ["CVE", "MCP", "命令注入"]
+    },
+    {
+      "id": 824,
+      "title": "CVE-2026-150030: Postiz OAuth 应用令牌越权授予管理员权限",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150030",
+      "source": "NVD",
+      "date": "2026-12-11",
+      "summary": "CVSS 3.1 7.6 High。Postiz 后端接受任何未撤销的 OAuth 应用（含 MCP 客户端）令牌即给予组织管理员权限，不校验批准者角色与是否仍在组织内，且移除成员不撤销其批准的令牌，被移除/禁用成员可继续读写删组织数据。",
+      "tags": ["CVE", "MCP", "权限提升"]
+    },
+    {
+      "id": 825,
+      "title": "CVE-2026-149781: Pydantic AI 工具返回数据被还原为文件致内网下载/凭据滥用",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149781",
+      "source": "NVD",
+      "date": "2026-12-11",
+      "summary": "CVSS 3.1 6.8 Medium。Pydantic AI 的 CodeMode 与延迟工具结果两条路径按“形状”把第三方可控数据还原为文件项，攻击者无需注入指令即可让应用下载内网 URL（force_download=allow-local 关闭私网阻断）或让模型提供方以应用凭据读取 s3:// 等对象；pydantic-ai(-slim) 2.80.0、pydantic-ai-harness 0.80.0 修复。",
+      "tags": ["CVE", "LLM Agent", "数据外泄"]
+    },
+    {
+      "id": 826,
+      "title": "CVE-2026-150308: Nezha 撤销后凭挂起请求体重放 API token",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150308",
+      "source": "NVD",
+      "date": "2026-12-11",
+      "summary": "CVSS 4.0 6.0 Medium / 3.1 5.9 Medium。Nezha 2.8.0 之前版本会话过期校验不足，攻击者持被盗 API token 可在改密前建立 MCP 或 REST 连接并暂不发送请求体，撤销后再释放请求体执行 server.exec 等 tools/call 或 REST 写操作；2.8.0 修复。",
+      "tags": ["CVE", "MCP", "会话管理"]
+    },
+    {
+      "id": 827,
+      "title": "CVE-2026-102288: fastCRW 管理/指标路由未鉴权且 CORS 全放开",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102288",
+      "source": "NVD",
+      "date": "2026-12-11",
+      "summary": "CVSS 3.1 7.3 High。fastCRW 0.26.1 之前版本仅对 API 路由做 API key 鉴权，POST /admin/breakers/reset、GET /metrics 等挂在未认证基础路由上，未认证者可重置渲染熔断器并读取内部遥测，宽松 CORS 还允许操作者浏览的网页跨域驱动这些路由；0.26.1 修复。",
+      "tags": ["CVE", "MCP", "未授权访问"]
+    },
+    {
+      "id": 828,
+      "title": "CVE-2026-102347: NextCRM MCP 工具写操作授权绕过",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102347",
+      "source": "NVD",
+      "date": "2026-12-11",
+      "summary": "CVSS 3.1 7.6 High。NextCRM 0.18.0 之前版本 MCP 项目工具误用读式 userBoardWhere()（含 sharedWith）授权写操作，持 MCP API token 的低权限用户可改写/软删只读共享的看板、增改任务与评论、跨项目范围操作对象 UUID 并泄露评论与文档元数据；0.18.0 修复。",
+      "tags": ["CVE", "MCP", "授权绕过"]
+    },
+    {
+      "id": 829,
+      "title": "CVE-2026-150496: OpenShift Lightspeed AgenticRun API 潜在权限提升",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150496",
+      "source": "NVD",
+      "date": "2026-12-12",
+      "summary": "CVSS 3.1 8.8 High。源码审查发现 Lightspeed Operator 捆绑的 AgenticRun API 允许 Secret 引用、skills 镜像与 MCP 端点，可能以特权 agentic 控制器身份处理；若外部控制器未对租户资源做适当授权，这些输入可暴露凭据或授予更高执行权限。",
+      "tags": ["CVE", "LLM Agent", "权限提升"]
+    },
+    {
+      "id": 830,
+      "title": "CVE-2026-150261: Agenta Vertex AI token_uri 单次校验 SSRF",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150261",
+      "source": "NVD",
+      "date": "2026-12-11",
+      "summary": "CVSS 4.0 5.3 Medium / 3.1 5.0 Medium。Agenta 0.119.0–0.133.3 的 LLM 网关对 Vertex AI 服务账号 token_uri 仅校验一次，认证工作区用户可设置重定向或 DNS 重绑定到内网地址的合法 host，使 API 服务器触达内网或云元数据服务。",
+      "tags": ["CVE", "LLMOps", "SSRF"]
+    },
+    {
+      "id": 831,
+      "title": "CVE-2026-150258: f-ck_data_brokers robots.txt 重定向 SSRF",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150258",
+      "source": "NVD",
+      "date": "2026-12-11",
+      "summary": "CVSS 4.0 5.3 Medium / 3.1 4.7 Medium。f-ck_data_brokers 的 persona.fetch_robots() 跟随未校验的 robots.txt 重定向，persona 中指定的恶意网站可把 robots.txt 请求引至 localhost、内网或云元数据地址，造成对内部服务的盲 GET 请求。",
+      "tags": ["CVE", "LLM Agent", "SSRF"]
+    },
     {
       "id": 781,
       "title": "The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS)",

@@ -1,6 +1,105 @@
 {
-  "updatedAt": "2026-12-18T09:02:30+08:00",
+  "updatedAt": "2026-12-21T10:48:30+08:00",
   "items": [
+    {
+      "id": 911,
+      "title": "AuthDiff: Measuring and Constraining Authorization Drift in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.29904",
+      "source": "arXiv",
+      "date": "2026-12-18",
+      "summary": "提出并度量“授权漂移”：LLM Agent 在执行中更新自身授权策略以适应工具结果揭示的任务需求，后续策略更新会放行最初被拒的请求且缺乏可信授权依据，使监控对后续消息、文件改动放行，为 Agent 安全评估补上策略演化维度。",
+      "tags": ["LLM Agent", "授权", "运行时防护"]
+    },
+    {
+      "id": 912,
+      "title": "Ask Once, Answer Many: Rethinking Shared Memory for Multi-User Agents Across Organizational Silos",
+      "url": "https://arxiv.org/abs/2612.29983",
+      "source": "arXiv",
+      "date": "2026-12-18",
+      "summary": "多用户工作场景 Agent 的证据采集在上游就决定了共享记忆的去向：问得窄会丢弃同事所需记录，问得宽又会把同事私有记录外泄。提出 Verified Joint Inquiry（VJI）：由联合 LLM 规划器每轮为多个用户发出一条共享查询，宽问窄答。",
+      "tags": ["LLM Agent", "记忆治理", "隐私"]
+    },
+    {
+      "id": 913,
+      "title": "From Side-by-Side Accompaniment to Wheelchair Pushing: A Cross-Domain Risk and Autonomy Assessment of Assistive Humanoids",
+      "url": "https://arxiv.org/abs/2612.29852",
+      "source": "arXiv",
+      "date": "2026-12-18",
+      "summary": "针对养老照护场景中人形机器人两类移动协助——非接触室内陪同与推轮椅——做跨领域风险与自主性评估，讨论在支持日常活动的同时不损害安全、个人选择与人类关系的边界。",
+      "tags": ["人形机器人", "机器人安全", "风险评估"]
+    },
+    {
+      "id": 914,
+      "title": "CVE-2026-97392: prism-coder MCP 网关无认证读写持久会话记忆",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97392",
+      "source": "NVD",
+      "date": "2026-12-18",
+      "summary": "CVSS 3.1 9.4 Critical。Prism Coder 19.2.5 之前版本的 HTTP 桥未认证即把网络请求转发到内部 MCP 网关，可触达者可读取持久项目上下文并修改供未来 AI 会话使用的存储记忆，造成记忆投毒；19.2.5 修复。",
+      "tags": ["CVE", "MCP", "记忆投毒"]
+    },
+    {
+      "id": 915,
+      "title": "CVE-2026-155676: MemPalace 回环 MCP 服务器缺认证",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155676",
+      "source": "NVD",
+      "date": "2026-12-18",
+      "summary": "CVSS 4.0 6.9 Medium / 3.1 6.1 Medium。MemPalace 3.5.0–3.12.0 的 loopback HTTP MCP 服务器缺认证，本地攻击者可无 bearer token 调用工具：读取任意目录文件内容、写入持久 Agent 记忆（diary/kg/artifact）。",
+      "tags": ["CVE", "MCP", "未授权访问"]
+    },
+    {
+      "id": 916,
+      "title": "CVE-2026-114587: Zephyr MCP251xFD CAN 驱动 DLC 未收敛致越界",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114587",
+      "source": "NVD",
+      "date": "2026-12-18",
+      "summary": "CVSS 3.1 7.1 High。Zephyr RTOS 的 MCP251xFD CAN 驱动把经典帧原始 4 位 DLC（9–15）未收敛即写入 can_frame，ISO-TP 接收方按 63–64 字节从 8 字节缓冲越界读写，CAN 总线上任一节点的单帧即可造成内存损坏并泄露栈内容——影响机器人与车辆 CAN 总线节点。",
+      "tags": ["CVE", "CAN 总线", "内存越界"]
+    },
+    {
+      "id": 917,
+      "title": "CVE-2026-152692: IntelliJ 不可信项目经 MCP 调试器工具执行代码",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152692",
+      "source": "NVD",
+      "date": "2026-12-18",
+      "summary": "CVSS 3.1 7.8 High。JetBrains IntelliJ Platform 2026.1.5.3 / 2026.2.7 / 2026.3.2 之前版本，不可信项目可经 MCP 服务器调试器工具执行代码，打开恶意仓库即触发。",
+      "tags": ["CVE", "MCP", "代码执行"]
+    },
+    {
+      "id": 918,
+      "title": "CVE-2026-154229: DataGrip MCP 连接编辑工具把数据库凭据发往其他主机",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154229",
+      "source": "NVD",
+      "date": "2026-12-18",
+      "summary": "CVSS 3.1 6.1 Medium。JetBrains DataGrip 2026.3.2 之前版本的 MCP 连接编辑工具可把存储的数据库凭据发送到另一主机，2026.3.2 修复。",
+      "tags": ["CVE", "MCP", "凭据泄露"]
+    },
+    {
+      "id": 919,
+      "title": "CVE-2026-156020: Birkly CMS 只读 MCP 连接可执行写与管理操作",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156020",
+      "source": "NVD",
+      "date": "2026-12-20",
+      "summary": "CVSS 4.0 7.2 High / 3.1 8.3 High。Birkly CMS 0.0.3 之前版本 MCP cms_admin_action 工具授权不正确，持只读 viewer MCP API key 的攻击者可编辑内容、安装/删除插件、修改 Git remote 并执行 pull/push。",
+      "tags": ["CVE", "MCP", "授权绕过"]
+    },
+    {
+      "id": 920,
+      "title": "CVE-2026-156019: Birkly CMS MCP 排序操作路径穿越",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156019",
+      "source": "NVD",
+      "date": "2026-12-20",
+      "summary": "CVSS 4.0 5.3 Medium / 3.1 4.3 Medium。Birkly CMS 0.0.3 之前版本 MCP content.set_entry_order 与 sub_entries.set_order 未校验 collection/entry_id，认证攻击者可用 ../ 序列在内容目录外创建目录并写入 order.json。",
+      "tags": ["CVE", "MCP", "路径穿越"]
+    },
+    {
+      "id": 921,
+      "title": "CVE-2026-156152: Nezha MCP 响应差异泄露跨租户服务器 ID",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156152",
+      "source": "NVD",
+      "date": "2026-12-20",
+      "summary": "CVSS 4.0 5.3 Medium / 3.1 4.3 Medium。Nezha 2.9.0 之前版本 MCP server.get 与 fs.list 工具存在响应差异，持读 scope MCP token 的 RoleMember 可探测顺序 server_id、以“权限拒绝”与“agent 离线”错误区分其他租户服务器；2.9.0 修复。",
+      "tags": ["CVE", "MCP", "信息泄露"]
+    },
     {
       "id": 890,
       "title": "Malicious Thoughts: Compiling Malware into Language Models without Training",

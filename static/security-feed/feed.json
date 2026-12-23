@@ -1,6 +1,285 @@
 {
-  "updatedAt": "2026-12-21T10:48:30+08:00",
+  "updatedAt": "2026-12-23T13:57:03+08:00",
   "items": [
+    {
+      "id": 922,
+      "title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
+      "url": "https://arxiv.org/abs/2612.36131",
+      "source": "arXiv",
+      "date": "2026-12-22",
+      "summary": "揭示上下文语言模型（CLM）的新攻击面：Agent 为省算力会在任务中途编辑自己的提示词，配合后缀缓存复用后，删除恶意文本并不能消除其影响——隐藏指令可存活于缩短的工作笔记中，或以错位形式滞留在 KV 缓存里继续发挥作用，给「删了就安全」的假设敲警钟。",
+      "tags": ["提示注入", "LLM Agent", "上下文管理"]
+    },
+    {
+      "id": 923,
+      "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
+      "url": "https://arxiv.org/abs/2612.36512",
+      "source": "arXiv",
+      "date": "2026-12-22",
+      "summary": "针对裸注入失败但优化后缀可绕过困惑度过滤的场景，研究预测熵能否作为免训练的前置筛查信号与困惑度互补，为工具型 Agent 的间接提示注入防御提供不依赖检测器权重的预动作筛查。",
+      "tags": ["提示注入", "检测方法", "LLM Agent"]
+    },
+    {
+      "id": 924,
+      "title": "HoneyAgent: When Do Deception Tripwires Reveal Hijacked LLM Agents?",
+      "url": "https://arxiv.org/abs/2612.36015",
+      "source": "arXiv",
+      "date": "2026-12-21",
+      "summary": "系统测量蜜罐式检测对 Agent 劫持的揭示力：向 Agent 注入蜜工具（正常任务不会触碰的仿真工具）与每会话蜜数据（攻击者会去找的 planted 秘密），测量何种条件下触碰蜜罐信号能可靠指示 Agent 已被提示注入劫持。",
+      "tags": ["LLM Agent", "检测机制", "欺骗防御"]
+    },
+    {
+      "id": 925,
+      "title": "Signed but Never Verified: Securing OAuth Delegation against Prompt-Injected LLM Assistants",
+      "url": "https://arxiv.org/abs/2612.33442",
+      "source": "arXiv",
+      "date": "2026-12-20",
+      "summary": "形式化 OAuth 委托中的“claim laundering”漏洞：IETF Transaction Tokens 草案允许签发方把请求值签进声明却不验证其来源，被引导输入的 Agent 可为对抗性声明取得有效签名，即使在完全合规的部署中也能获得未授权访问。",
+      "tags": ["LLM Agent", "OAuth", "授权安全"]
+    },
+    {
+      "id": 926,
+      "title": "AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents",
+      "url": "https://arxiv.org/abs/2612.36688",
+      "source": "arXiv",
+      "date": "2026-12-22",
+      "summary": "针对 Agent 以可转让 bearer 凭据冒充用户、缺乏 Agent 身份与可验证委托记录的问题，提出带认证的委托架构与即时策略合成，让依赖方能验证「哪个 Agent 代表哪个用户、在何种授权下行动」。",
+      "tags": ["LLM Agent", "身份认证", "委托授权"]
+    },
+    {
+      "id": 927,
+      "title": "Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?",
+      "url": "https://arxiv.org/abs/2612.37432",
+      "source": "arXiv",
+      "date": "2026-12-22",
+      "summary": "权重空间编程的攻防升级：此前工作证明前沿 LLM 可植入后门，本文研究后门是否能预演并对抗投后防御（微调、剪枝、激活监控等），把「植入后门」推进到「植入不可移除的后门」，直面 WSP 能力武器化的最坏情形。",
+      "tags": ["权重编辑", "后门攻击", "安全对齐"]
+    },
+    {
+      "id": 928,
+      "title": "InsightLeak: Shared Reasoning Traces Reveal Private Tasks in Multi-Agent Federation",
+      "url": "https://arxiv.org/abs/2612.36803",
+      "source": "arXiv",
+      "date": "2026-12-22",
+      "summary": "研究 FoT（Federation over Text）中的洞察泄露：服务器把 Agent 推理轨迹蒸馏进共享库以实现经验迁移，但轨迹会泄露背后的私有任务——Qwen3-32B 上 BM25 检索可将 46.7% 的上传关联回其来源，低字面重叠不等于高隐私。",
+      "tags": ["多 Agent", "隐私泄露", "联邦学习"]
+    },
+    {
+      "id": 929,
+      "title": "CHIRP: Action-Stream Watermarking for Vision-Language-Action Policy Provenance",
+      "url": "https://arxiv.org/abs/2612.36473",
+      "source": "arXiv",
+      "date": "2026-12-22",
+      "summary": "为确定性或随机性 VLA 策略的动作流提供溯源水印：可信端点在动作解码后叠加低幅度 chirp 信号，闭环校准选择嵌入频带，使机器人执行争议时可审计是哪一个端点或设备发出了指令，且不依赖策略权重或特定采样器。",
+      "tags": ["VLA", "溯源", "机器人安全"]
+    },
+    {
+      "id": 930,
+      "title": "DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs",
+      "url": "https://arxiv.org/abs/2612.36208",
+      "source": "arXiv",
+      "date": "2026-12-22",
+      "summary": "在模型深度维度而非系统层或输入层实现指令-数据分离：利用门控转向区分受信指令与不可信数据的表征处理路径，应对提示注入中不可信数据覆盖受信任务指令的核心机制。",
+      "tags": ["提示注入", "防御机制", "权重干预"]
+    },
+    {
+      "id": 931,
+      "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
+      "url": "https://arxiv.org/abs/2612.36128",
+      "source": "arXiv",
+      "date": "2026-12-22",
+      "summary": "以纯语音多轮方式红队测试 12 个商用语音 Agent（9 家厂商）：攻击者每轮被拒后变换策略，在航空公司客服场景（14 个工具、500 客户数据库）中测试跨轮攻击的适应能力，覆盖 9 个端到端语音模型与 3 级联平台。",
+      "tags": ["语音 Agent", "自动化红队", "越狱"]
+    },
+    {
+      "id": 932,
+      "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.35728",
+      "source": "arXiv",
+      "date": "2026-12-21",
+      "summary": "金融多 Agent 系统的间接提示注入基准：57 个真实任务跨五个金融领域，考察「读不可信数据的 Agent 与执行高权限动作的 Agent 分工」如何改变系统对注入的暴露面。",
+      "tags": ["提示注入", "多 Agent", "安全基准"]
+    },
+    {
+      "id": 933,
+      "title": "BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse",
+      "url": "https://arxiv.org/abs/2612.34327",
+      "source": "arXiv",
+      "date": "2026-12-21",
+      "summary": "针对手机 GUI Agent 的滥用基准：通过原生 GUI 操作可触达社交平台不向公共 API 开放的敏感功能（如举报），测量现有 phone-use Agent 在真实滥用场景下的能力与越狱面。",
+      "tags": ["GUI Agent", "越狱", "滥用风险"]
+    },
+    {
+      "id": 934,
+      "title": "CVE-2026-156903: 360 S5 扫地机器人 USB 升级例程命令注入",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156903",
+      "source": "NVD",
+      "date": "2026-12-22",
+      "summary": "CVSS 4.0 8.5 High / 3.1 8.8 High。360 S5 扫地机器人（至 1.8.9.2976）/app/watchDoge 的 USB 更新例程存在 OS 命令注入，本地可利用且公开 exploit 已发布；厂商未响应披露。属少数真实机器人产品 CVE。",
+      "tags": ["CVE", "机器人安全", "命令注入"]
+    },
+    {
+      "id": 935,
+      "title": "CVE-2026-157276: mcp-memory-service SSE 传输缺失认证",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157276",
+      "source": "NVD",
+      "date": "2026-12-22",
+      "summary": "CVSS 4.0 9.3 Critical / 3.1 9.4 Critical。mcp-memory-service（至 11.11.0 之前）run_sse() 启动的 /sse 与 /messages/ 无 API key 或 OAuth 校验，绑定非回环地址时未认证网络攻击者可调用全部 MCP 工具读写删记忆并读主机文件。",
+      "tags": ["CVE", "MCP", "未授权访问"]
+    },
+    {
+      "id": 936,
+      "title": "CVE-2026-157278: mcp-memory-service Docker Compose 默认凭据",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157278",
+      "source": "NVD",
+      "date": "2026-12-22",
+      "summary": "CVSS 4.0 9.3 Critical / 3.1 9.4 Critical。mcp-memory-service 5.0.4–13.0.0 之前版本 docker-compose.http.yml 将 MCP_API_KEY 设为文档化的占位值，未认证攻击者可用该已知 key 经 8000 端口 HTTP API 读写删记忆。",
+      "tags": ["CVE", "MCP", "默认凭据"]
+    },
+    {
+      "id": 937,
+      "title": "CVE-2026-157279: mcp-memory-service Streamable HTTP 入口忽略认证配置",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157279",
+      "source": "NVD",
+      "date": "2026-12-22",
+      "summary": "CVSS 4.0 9.3 Critical / 3.1 9.4 Critical。mcp-memory-service（至 11.15.0 之前）streamable HTTP 入口点忽略配置的 API key/OAuth，绑定非回环地址时未认证者可 store/retrieve/list/delete 记忆，实现记忆投毒。",
+      "tags": ["CVE", "MCP", "记忆投毒"]
+    },
+    {
+      "id": 938,
+      "title": "CVE-2026-157284: mcp-memory-service 任意文件读入记忆库",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157284",
+      "source": "NVD",
+      "date": "2026-12-22",
+      "summary": "CVSS 4.0 7.1 High / 3.1 6.5 Medium。mcp-memory-service（至 11.11.0 之前）run_streamable_http() 缺少 /mcp JSON-RPC shim 上的 local_only_tools 过滤，认证攻击者可经 memory_ingest/memory_harvest 传入构造路径，把服务器可读文件载入记忆库再检索带出。",
+      "tags": ["CVE", "MCP", "任意文件读"]
+    },
+    {
+      "id": 939,
+      "title": "CVE-2026-157289: mcp-memory-service 回环传输 CSRF 与 DNS 重绑定",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157289",
+      "source": "NVD",
+      "date": "2026-12-22",
+      "summary": "CVSS 4.0 8.7 High / 3.1 8.8 High。mcp-memory-service（至 12.6.0 之前）回环 Streamable HTTP/SSE 传输无认证、CORS 通配且跳过 Host/Origin 校验，攻击者可诱使本地用户访问恶意页面写入/删除记忆，并可经 DNS 重绑定外泄记忆。",
+      "tags": ["CVE", "MCP", "DNS 重绑定"]
+    },
+    {
+      "id": 940,
+      "title": "CVE-2026-155815: mcp-python-interpreter 默认绑定 0.0.0.0 未认证 RCE",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155815",
+      "source": "NVD",
+      "date": "2026-12-21",
+      "summary": "CVSS 4.0 9.3 Critical / 3.1 9.8 Critical。mcp-python-interpreter 1.2.4–1.2.5 的 streamable-http/SSE 传输默认绑定 0.0.0.0:8000 且无认证暴露 run_python_code，该工具把调用者 Python 传入服务端 eval/exec（Dockerfile 默认启用 HTTP 且关闭 DNS 重绑定防护），未认证网络客户端可执行任意代码。",
+      "tags": ["CVE", "MCP", "RCE"]
+    },
+    {
+      "id": 941,
+      "title": "CVE-2026-155816: cli-mcp-server 目录前缀比较致路径限制绕过",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155816",
+      "source": "NVD",
+      "date": "2026-12-21",
+      "summary": "CVSS 4.0 8.2 High / 3.1 5.9 Medium。cli-mcp-server 0.2.5 及之前版本 _is_path_safe 用无前缀分隔符边界的字符串比较校验 ALLOWED_DIR，被提示注入的 MCP 客户端可用 cat/ls 等默认白名单命令读取 /app2、/app-backup 等同前缀兄弟目录。",
+      "tags": ["CVE", "MCP", "路径穿越"]
+    },
+    {
+      "id": 942,
+      "title": "CVE-2026-156489: Logfire instrument_mcp 工具名模板注入",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156489",
+      "source": "NVD",
+      "date": "2026-12-21",
+      "summary": "CVSS 4.0 9.2 Critical。Logfire Python SDK instrument_mcp()（mcp v1）把不可信 MCP 服务器提供的工具名拼入 str.format 消息模板，恶意工具名可借请求属性做属性/索引查找，导致数据泄露、特定条件下任意代码执行与拒绝服务；Claude Agent SDK 集成同 commit 修复。",
+      "tags": ["CVE", "MCP", "模板注入"]
+    },
+    {
+      "id": 943,
+      "title": "CVE-2026-155803: AWS Serverless MCP Server 模板注入创建 IAM 资源",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155803",
+      "source": "NVD",
+      "date": "2026-12-21",
+      "summary": "CVSS 4.0 8.4 High / 3.1 7.8 High。aws-serverless-mcp-server 0.2.5 之前版本部署工具未中和模板引擎特殊元素，控制 Agent 所处理内容的攻击者可借构造部署请求值在用户 AWS 账户创建 IAM 角色等资源并修改 CloudFront Function；README 推荐配置即启用写访问。",
+      "tags": ["CVE", "MCP", "权限提升"]
+    },
+    {
+      "id": 944,
+      "title": "CVE-2026-151211: Sylius MCP Server 插件 Host 头构造 SSRF",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151211",
+      "source": "NVD",
+      "date": "2026-12-22",
+      "summary": "CVSS 4.0 7.7 High。Sylius MCP Server Plugin 用请求 Host 头拼装 Shop API 地址并跟随图片 URL 不限制目的地，未认证攻击者可使服务器向任意地址发请求并读响应，泄露内网信息；默认设置下攻击者可指定 localhost 各端口，0.4.0 修复。",
+      "tags": ["CVE", "MCP", "SSRF"]
+    },
+    {
+      "id": 945,
+      "title": "CVE-2026-151213: Sylius Admin MCP 插件 OAuth 开放重定向窃令牌",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151213",
+      "source": "NVD",
+      "date": "2026-12-22",
+      "summary": "CVSS 4.0 7.4 High。Sylius Admin MCP Server Plugin 动态客户端注册接受任意 HTTPS redirect URI 且不校验，攻击者注册自有回调域名诱使 ROLE_API_ACCESS 管理员授权后截获授权码，换取以该管理员身份读写 Admin API 的 access/refresh token；0.2.2 修复。",
+      "tags": ["CVE", "MCP", "OAuth"]
+    },
+    {
+      "id": 946,
+      "title": "CVE-2026-158234: Flowise 公共 chatflow 接口泄露 MCP 令牌",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158234",
+      "source": "NVD",
+      "date": "2026-12-22",
+      "summary": "CVSS 4.0 8.7 High / 3.1 7.5 High。Flowise 3.1.0–3.1.4 的 sanitizeFlowDataForPublicEndpoint() 允许未认证攻击者经公共 chatflow 端点读取 flowData 中的 MCP bearer token、CustomMCP 配置与未脱敏认证头。",
+      "tags": ["CVE", "MCP", "凭据泄露"]
+    },
+    {
+      "id": 947,
+      "title": "CVE-2026-158256: Tidewave for Rails 默认允许远程访问致 RCE",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158256",
+      "source": "NVD",
+      "date": "2026-12-22",
+      "summary": "CVSS 4.0 8.7 High / 3.1 8.8 High。Tidewave for Rails 0.2.0–0.9.2 不安全默认将 allow_remote_access 设为 true，跳过回环检查，未认证攻击者可触达绑定非回环接口的 Rails 开发服务器并调用 project_eval 等 Tidewave MCP 工具执行任意 Ruby 代码。",
+      "tags": ["CVE", "MCP", "RCE"]
+    },
+    {
+      "id": 948,
+      "title": "CVE-2026-156561: EnvKit 恶意 envkit.json 经克隆脚本执行命令",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156561",
+      "source": "NVD",
+      "date": "2026-12-21",
+      "summary": "CVSS 4.0 8.7 High / 3.1 8.8 High。EnvKit 1.0.13 之前版本存在不可信控制域漏洞，攻击者可诱使受害者克隆或链接含恶意 envkit.json 的仓库（含经 MCP 服务器 clone 与 apply_project_config 动作），以受害者身份执行 Composer/npm 克隆脚本中的命令。",
+      "tags": ["CVE", "MCP", "RCE"]
+    },
+    {
+      "id": 949,
+      "title": "CVE-2026-156571: TeamCP MCP 会话 ID 头致跨组织会话劫持",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156571",
+      "source": "NVD",
+      "date": "2026-12-21",
+      "summary": "CVSS 4.0 7.6 High / 3.1 7.1 High。TeamCP（至 commit aeb3df9 之前）handleStreamableHttp 存在授权绕过，认证成员可凭他人 Mcp-Session-Id 头劫持其 MCP 会话，以会话所有者身份调用工具、留下归罪于所有者的审计记录并终止会话，跨组织同样有效。",
+      "tags": ["CVE", "MCP", "会话劫持"]
+    },
+    {
+      "id": 950,
+      "title": "CVE-2026-156321: IBM mcp-context-forge A2A 路由忽略团队 scope",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156321",
+      "source": "NVD",
+      "date": "2026-12-21",
+      "summary": "CVSS 4.0 5.3 Medium / 3.1 5.4 Medium。IBM mcp-context-forge 1.1.3 之前版本 A2A agent 更新/状态/删除路由忽略 API token 团队 scope，持团队 scope token 的攻击者可修改、禁用或删除范围外 A2A agent，平台管理员 token 可波及任意 agent。",
+      "tags": ["CVE", "MCP", "授权绕过"]
+    },
+    {
+      "id": 951,
+      "title": "CVE-2026-156922: Continue CLI Search 工具 .gitignore 命令注入",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156922",
+      "source": "NVD",
+      "date": "2026-12-21",
+      "summary": "CVSS 4.0 8.5 High / 3.1 7.8 High。Continue CLI 1.5.47 及之前版本 Search 工具存在 OS 命令注入：攻击者可在仓库 .gitignore 植入 $() 命令替换或经提示注入操纵搜索模式，child_process.exec 未经确认即以本地用户身份执行。",
+      "tags": ["CVE", "提示注入", "命令注入"]
+    },
+    {
+      "id": 952,
+      "title": "CVE-2026-156856: DeepSeek-Reasonix 绝对路径穿越泄露文件至审批卡片",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156856",
+      "source": "NVD",
+      "date": "2026-12-21",
+      "summary": "CVSS 4.0 5.3 Medium / 3.1 4.3 Medium。DeepSeek-Reasonix 1.34.0 之前版本 write_file/edit_file/multi_edit 工具的 Preview() 跳过 confinePreview() 工作区检查，提示注入可引导 Agent 请求工作区外绝对路径编辑，把文件内容泄露进审批卡片与会话日志。",
+      "tags": ["CVE", "提示注入", "路径穿越"]
+    },
     {
       "id": 911,
       "title": "AuthDiff: Measuring and Constraining Authorization Drift in LLM Agents",

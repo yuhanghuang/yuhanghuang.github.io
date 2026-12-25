@@ -1,6 +1,222 @@
 {
-  "updatedAt": "2026-12-23T13:57:03+08:00",
+  "updatedAt": "2026-12-25T09:03:17+08:00",
   "items": [
+    {
+      "id": 953,
+      "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+      "url": "https://arxiv.org/abs/2612.39352",
+      "source": "arXiv",
+      "date": "2026-12-23",
+      "summary": "多语言工具投毒防御基准：Agent 以任意语言读取发布者撰写的工具描述，而检查器通常只懂英语；先归一化翻译再检查会产生“检查器与 Agent 读到不同文本”的结构性漏洞，系统评估此类防御在跨语言场景下的失效点。",
+      "tags": ["工具投毒", "LLM Agent", "多语言"]
+    },
+    {
+      "id": 954,
+      "title": "The Agent That Didn't Look: Causally Verified Detection of Investigative Omission as Insider Risk in Autonomous Agents",
+      "url": "https://arxiv.org/abs/2612.39179",
+      "source": "arXiv",
+      "date": "2026-12-23",
+      "summary": "把内部人威胁检测从“做了什么”扩展到“没做什么”：持固定凭据的自治 Agent 因疏忽、规避或被攻陷而不执行本应执行的高价值调查动作，用信息价值（VoI）形式化“调查性缺失”，并提出干预式缺失验证（IOV）做因果级检测。",
+      "tags": ["LLM Agent", "内部威胁", "因果检测"]
+    },
+    {
+      "id": 955,
+      "title": "Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents",
+      "url": "https://arxiv.org/abs/2612.39085",
+      "source": "arXiv",
+      "date": "2026-12-23",
+      "summary": "反直觉发现：在能关联用户历史选择的服务上，删除 Agent 记忆可能比保留泄露更多——删除同时重置了使选择一致的随机性。以比特为单位形式化“遗忘的隐私代价”，为 Agent 记忆删除策略提供量化依据。",
+      "tags": ["LLM Agent", "记忆治理", "隐私"]
+    },
+    {
+      "id": 956,
+      "title": "Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agentic Auditing",
+      "url": "https://arxiv.org/abs/2612.39062",
+      "source": "arXiv",
+      "date": "2026-12-23",
+      "summary": "提出新威胁模型 resource cloaking：恶意资源发布者主动在内容中注入触发推理时安全护栏的材料，使 Agent 的审计工作被护栏打断，把本应保护用户的安全机制武器化为拒绝审计的手段。",
+      "tags": ["LLM Agent", "护栏滥用", "拒绝服务"]
+    },
+    {
+      "id": 957,
+      "title": "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs",
+      "url": "https://arxiv.org/abs/2612.38128",
+      "source": "arXiv",
+      "date": "2026-12-23",
+      "summary": "提出 NeedProof：当 Agent 因推理错误、幻觉依赖或对抗性工具元数据过度索取用户隐私属性时，用零知识证明使披露必要性可验证，同时不暴露服务方专有工作流，为 Agent 隐私披露提供可审计的必要性凭证。",
+      "tags": ["LLM Agent", "隐私", "零知识证明"]
+    },
+    {
+      "id": 958,
+      "title": "SkillSpector: A Pre-Publication Security Control for Agent Skills",
+      "url": "https://arxiv.org/abs/2612.38115",
+      "source": "arXiv",
+      "date": "2026-12-23",
+      "summary": "针对 Agent 技能把自然语言指令、激活元数据、权限声明、依赖与可执行代码混合打包带来的新型供应链面，提出发布前安全控制 SkillSpector：跨维度推理扫描技能，在发布前拦截恶意或危险技能。",
+      "tags": ["Agent Skill", "供应链安全", "安全扫描"]
+    },
+    {
+      "id": 959,
+      "title": "CVE-2026-155258: TP-Link Tapo RV20/RV30 Max 扫地机器人语音包配置命令注入",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155258",
+      "source": "NVD",
+      "date": "2026-12-23",
+      "summary": "CVSS 4.0 8.5 High。Tapo RV20 Max / RV20 Max Plus / RV30 Max / RV30 Max Plus 扫地机器人语音包配置功能对用户参数校验不当，认证攻击者可以 root 权限执行任意系统命令，导致设备被未授权控制、敏感信息泄露或功能被篡改。",
+      "tags": ["CVE", "机器人安全", "命令注入"]
+    },
+    {
+      "id": 960,
+      "title": "CVE-2026-155259: TP-Link Tapo RV 扫地机器人空指针解引用",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155259",
+      "source": "NVD",
+      "date": "2026-12-23",
+      "summary": "CVSS 4.0 7.1 High。Tapo RV20/RV30 Max 系列请求参数处理存在空指针解引用，构造缺失或畸形参数的请求可使设备服务崩溃，造成反复服务中断与间歇性不可用。",
+      "tags": ["CVE", "机器人安全", "拒绝服务"]
+    },
+    {
+      "id": 961,
+      "title": "CVE-2026-155260: TP-Link Tapo RV 扫地机器人固件上传资源耗尽",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155260",
+      "source": "NVD",
+      "date": "2026-12-23",
+      "summary": "CVSS 4.0 7.1 High。Tapo RV20/RV30 Max 系列固件上传功能存在不受控资源消耗，超大上传可耗尽设备 CPU/内存致服务崩溃，造成反复中断与设备暂时不可用。",
+      "tags": ["CVE", "机器人安全", "拒绝服务"]
+    },
+    {
+      "id": 962,
+      "title": "CVE-2026-158812: mcp-workspace 路径穿越任意文件读写删",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158812",
+      "source": "NVD",
+      "date": "2026-12-23",
+      "summary": "CVSS 4.0 8.5 High / 3.1 7.8 High。mcp-workspace 0.1.13 之前版本 normalize_path() 存在路径穿越，攻击者经 read_file/save_file/delete_this_file 的 file_path 提供绝对路径加 .. 或符号链接，可以服务器进程权限在项目目录外读取、创建、覆盖和删除文件。",
+      "tags": ["CVE", "MCP", "路径穿越"]
+    },
+    {
+      "id": 963,
+      "title": "CVE-2026-158880: code-review-graph 评审上下文路径穿越读敏感文件",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158880",
+      "source": "NVD",
+      "date": "2026-12-23",
+      "summary": "CVSS 4.0 7.1 High / 3.1 6.5 Medium。code-review-graph 2.4.0 之前版本 get_review_context() 存在路径穿越，攻击者可在被评审仓库中植入指令引导 MCP 工具调用，读取 SSH 密钥、token 与配置文件并经 source_snippets 带出。",
+      "tags": ["CVE", "提示注入", "路径穿越"]
+    },
+    {
+      "id": 964,
+      "title": "CVE-2026-158901: DeepTutor 宽松 CORS + 管理员 API 致 MCP 命令执行",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158901",
+      "source": "NVD",
+      "date": "2026-12-23",
+      "summary": "CVSS 4.0 8.7 High / 3.1 8.8 High。DeepTutor 1.7.7 及之前版本默认关闭认证时 require_admin() 把所有调用者当管理员且 CORS 允许任意来源带凭据，用户访问的恶意网页可跨源请求管理 API 读写设置，并经 /api/settings/mcp/test 在主机上执行攻击者提供的 MCP 服务器命令。",
+      "tags": ["CVE", "MCP", "RCE"]
+    },
+    {
+      "id": 965,
+      "title": "CVE-2026-158188: Google MCP Toolbox generic auth 未校验 JWT issuer",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158188",
+      "source": "NVD",
+      "date": "2026-12-23",
+      "summary": "CVSS 4.0 7.6 High。Google MCP Toolbox for Databases 0.31.0–1.14.0 的 generic auth provider 校验签名与 aud 但不校验 iss，JWKS 信任跨签发方共享密钥的部署中，持其他签发方同 aud 有效 JWT 的攻击者可绕过 /mcp 与 /api 认证调用受保护工具；1.15.0 修复。",
+      "tags": ["CVE", "MCP", "认证绕过"]
+    },
+    {
+      "id": 966,
+      "title": "CVE-2026-158226: Google Agent Mesh 伪造 X-Mesh-Mcp-Tool 头绕过工具白名单",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158226",
+      "source": "NVD",
+      "date": "2026-12-23",
+      "summary": "CVSS 4.0 8.6 High。Google Agent Mesh v0.1.0-rc.9–v0.2.0 的 Envoy ext_authz/ext_proc 检查点在请求含非空 X-Mesh-Mcp-Tool 头时跳过 JSON-RPC 体检查、按头值评估 allowed_tools，持任务受限 Biscuit 的调用者可在头部填白名单工具、在 body 中调用被禁工具；v0.3.0 修复。",
+      "tags": ["CVE", "MCP", "策略绕过"]
+    },
+    {
+      "id": 967,
+      "title": "CVE-2026-158227: Google Agent Mesh JSON-RPC 解析差异绕过工具限制",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158227",
+      "source": "NVD",
+      "date": "2026-12-23",
+      "summary": "CVSS 4.0 7.6 High。Agent Mesh 用 Go encoding/json 解析 MCP 请求（键大小写不敏感、重复键后者胜）却原样转发字节给后端，Python/TypeScript 后端大小写敏感，调用者可发送重复或大小写变体 method/params/name 键，使策略层放行握手而执行层运行被禁工具；v0.3.0 修复。",
+      "tags": ["CVE", "MCP", "解析器差异"]
+    },
+    {
+      "id": 968,
+      "title": "CVE-2026-159135: one-mcp 普通用户可读已安装 MCP 服务凭据",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159135",
+      "source": "NVD",
+      "date": "2026-12-24",
+      "summary": "CVSS 4.0 7.1 High / 3.1 6.5 Medium。one-mcp 1.0.13 及之前版本 GET /api/mcp_market/installed 缺 AdminAuth()，自注册普通用户即可读取管理员配置的 API key、bearer token 与密码（default_envs_json、headers_json、args_json 字段）。",
+      "tags": ["CVE", "MCP", "凭据泄露"]
+    },
+    {
+      "id": 969,
+      "title": "CVE-2026-159434: OpenClaw mcporter serveHttp 缺 Host/Origin 校验致 DNS 重绑定",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159434",
+      "source": "NVD",
+      "date": "2026-12-24",
+      "summary": "CVSS 4.0 7.6 High / 3.1 6.8 Medium。OpenClaw mcporter 0.11.0–0.20.1 的 serveHttp() 路由 /mcp 请求时不校验 Host/Origin 也不要求认证，恶意网站可经 DNS 重绑定以任意参数调用桥接的 MCP 工具（含文件读写）。",
+      "tags": ["CVE", "MCP", "DNS 重绑定"]
+    },
+    {
+      "id": 970,
+      "title": "CVE-2026-159017: MongoDB MCP Server 跨用户读取他人导出数据",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159017",
+      "source": "NVD",
+      "date": "2026-12-23",
+      "summary": "CVSS 4.0 7.1 High / 3.1 6.5 Medium。MongoDB MCP Server HTTP 传输缺少授权检查，多用户部署中任意基础权限用户可列出并读取其他用户导出的数据库内容，造成非预期数据泄露。",
+      "tags": ["CVE", "MCP", "信息泄露"]
+    },
+    {
+      "id": 971,
+      "title": "CVE-2026-157950: Quarkus MCP 通知流顺序 ID 可被劫持",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157950",
+      "source": "NVD",
+      "date": "2026-12-24",
+      "summary": "CVSS 3.1 8.8 High。Quarkus MCP 扩展（Red Hat Apicurio Registry 3 中）的瞬态通知连接使用可预测顺序 ID 且缺乏属主校验，认证攻击者可拦截、修改或终止其他用户的通知流。",
+      "tags": ["CVE", "MCP", "会话劫持"]
+    },
+    {
+      "id": 972,
+      "title": "CVE-2026-159269: mcp-for-stata do 文件路径参数 OS 命令注入",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159269",
+      "source": "NVD",
+      "date": "2026-12-24",
+      "summary": "CVSS 4.0 5.5 Medium / 3.1 7.3 High。SepineTam mcp-for-stata 1.22.0 及之前版本 stata_do 的 _execute_windows/_execute_windows_with_monitors 对 dofile_path 处理不当致 OS 命令注入，可远程利用且公开 exploit 已出现；1.23.0 修复。",
+      "tags": ["CVE", "MCP", "命令注入"]
+    },
+    {
+      "id": 973,
+      "title": "CVE-2026-158944: Mercury Agent shell 分段拼接绕过审批",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158944",
+      "source": "NVD",
+      "date": "2026-12-23",
+      "summary": "CVSS 4.0 8.6 High / 3.1 8.0 High。Mercury Agent 1.1.11 之前版本 PermissionManager.checkShellCommand() 可被分段拼接绕过：提示注入影响工具调用时在 'echo ok;' 等自动批准前缀后追加命令，无需用户批准即执行黑名单命令。",
+      "tags": ["CVE", "提示注入", "命令注入"]
+    },
+    {
+      "id": 974,
+      "title": "CVE-2026-133123: IBM ContextForge 跨租户调用他人 A2A agent",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133123",
+      "source": "NVD",
+      "date": "2026-12-23",
+      "summary": "CVSS 3.1 8.2 High。IBM ContextForge MCP Gateway 1.0.0–1.1.2 对 A2A 工具引用的 agent 缺少授权检查，认证用户可用其他租户存储的凭据调用其私有 A2A agent，读取响应并以受害者身份执行操作。",
+      "tags": ["CVE", "MCP", "授权绕过"]
+    },
+    {
+      "id": 975,
+      "title": "CVE-2026-130570: IBM ContextForge 上游身份声明签名不完整可伪造",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130570",
+      "source": "NVD",
+      "date": "2026-12-23",
+      "summary": "CVSS 3.1 7.4 High。IBM ContextForge MCP Gateway 1.0.0–1.1.1 发往上方的身份与权限声明签名不完整（缺 role/team/administrator 字段且无过期），攻击者可伪造或重放用户身份声明；未配置专用签名密钥时还会复用网关 token 签名密钥。",
+      "tags": ["CVE", "MCP", "身份伪造"]
+    },
+    {
+      "id": 976,
+      "title": "CVE-2026-130559: IBM ContextForge 团队管理员可提权至平台管理员",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130559",
+      "source": "NVD",
+      "date": "2026-12-23",
+      "summary": "CVSS 3.1 7.2 High。IBM ContextForge MCP Gateway 1.0.0–1.1.1 分配角色时缺少授权检查，持团队级用户管理权限的认证用户可将自己提权为平台管理员。",
+      "tags": ["CVE", "MCP", "权限提升"]
+    },
     {
       "id": 922,
       "title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
